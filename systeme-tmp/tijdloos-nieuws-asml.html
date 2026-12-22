@@ -1,0 +1,14 @@
+<div id="bbh-actueel" data-woorden="ASML" data-zelf="/leren/asml" style="background:#F3F7F4;border-radius:16px;padding:20px 24px;margin:28px 0">
+<p style="margin:0 0 6px;font-family:'Bricolage Grotesque',Arial,sans-serif;font-weight:800;font-size:20px">Actueel: het laatste nieuws over ASML</p>
+<p style="margin:0 0 12px;font-size:16px;color:#4A6357">Het profiel hierboven verandert weinig. Wat er nu speelt, lees je in deze artikelen. Dit lijstje werkt zichzelf bij.</p>
+<ul class="bbh-act-lijst" style="margin:0 0 10px;padding-left:20px;font-size:17px"><li>Laden…</li></ul>
+<a href="https://www.beleggenbeginthier.nl/leren/category/beursnieuws" style="color:#1F6B4A;font-weight:700;font-size:16px">Alle Beursnieuws bekijken →</a>
+</div>
+<script>
+(function(){var b=document.getElementById('bbh-actueel');if(!b)return;var w=b.getAttribute('data-woorden').toLowerCase().split(','),z=b.getAttribute('data-zelf'),l=b.querySelector('.bbh-act-lijst');
+var M=['jan','feb','mrt','apr','mei','jun','jul','aug','sep','okt','nov','dec'];
+function t(x,n){var m=x.match(new RegExp('<'+n+'>([\\s\\S]*?)</'+n+'>'));if(!m)return '';var d=document.createElement('textarea');d.innerHTML=m[1].replace(/<!\[CDATA\[|\]\]>/g,'');return d.value.trim();}
+fetch('/leren/feed').then(function(r){return r.text()}).then(function(x){var it=x.split('<item>').slice(1).map(function(i){return{ti:t(i,'title'),de:t(i,'description'),li:t(i,'link'),da:new Date(t(i,'pubDate'))}}).filter(function(a){var s=(a.ti+' '+a.de).toLowerCase();return a.li.indexOf(z)<0&&!/ uitgelegd: wat doet/.test(a.ti)&&w.some(function(k){return s.indexOf(k.trim())>=0})}).slice(0,4);
+if(!it.length){l.innerHTML='<li>Er is op dit moment geen recent nieuws over dit bedrijf.</li>';return;}
+l.innerHTML='';it.forEach(function(a){var li=document.createElement('li');li.style.marginBottom='6px';var e=document.createElement('a');e.href=a.li;e.textContent=a.ti;e.style.color='#0F2A1F';var s=document.createElement('span');s.style.cssText='color:#4A6357;font-size:14px';s.textContent=' · '+a.da.getDate()+' '+M[a.da.getMonth()]+' '+a.da.getFullYear();li.appendChild(e);li.appendChild(s);l.appendChild(li);});}).catch(function(){l.innerHTML='<li>Nieuws kon niet geladen worden.</li>';});})();
+</script>
