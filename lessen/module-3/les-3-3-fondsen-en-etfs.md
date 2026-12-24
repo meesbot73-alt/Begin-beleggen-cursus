@@ -1,6 +1,6 @@
 # Les 3.3: Beleggingsfondsen en ETF's
 
-**Leestijd:** ongeveer 16 minuten · **Video:** ongeveer 6 minuten
+**Leestijd:** ongeveer 26 minuten · **Video:** ongeveer 6 minuten
 
 ## In het kort
 
@@ -53,6 +53,29 @@ Veel beginners kiezen een fonds dat een **wereldindex** volgt. De bekendste:
 
 **Let op:** wereldindexen zijn "naar marktwaarde gewogen". Grote bedrijven krijgen een groot stuk. Omdat de Amerikaanse beurs heel groot is, bestaat de MSCI World voor ongeveer **70% uit Amerikaanse bedrijven**. Een wereldfonds is dus breed, maar wel flink Amerikaans. Dat is geen probleem, zolang je het weet. Wil je zien hoe echte fondsen heten, met ticker en ISIN? Kijk in de [bijlage: zo kan een portefeuille eruitzien](bijlage-voorbeeldportefeuilles.md). Afkortingen staan in de [begrippenlijst](../begrippenlijst.md).
 
+### Wat koop je eigenlijk? Een kijkje in een wereld-ETF
+
+Een wereld-ETF klinkt abstract. Maar je bent er mede-eigenaar mee van bedrijven die je elke dag tegenkomt. Een greep uit wat er in een fonds op de FTSE All-World zit:
+
+| Bedrijf | Land | Wat ze doen | Hoe zwaar in het fonds |
+| --- | --- | --- | --- |
+| Nvidia, Apple, Microsoft | VS | Chips, telefoons, software | Samen een flink stuk: elk een paar procent |
+| Amazon, Alphabet (Google), Meta | VS | Webwinkel en cloud, zoekmachine, sociale media | Elk ruim 1 tot een paar procent |
+| TSMC | Taiwan | Maakt chips voor onder meer Apple en Nvidia | Rond 1% |
+| Toyota | Japan | Auto's | Minder dan 0,5% |
+| Nestlé | Zwitserland | Voeding, koffie (Nespresso) | Minder dan 0,5% |
+| ASML | Nederland | Machines om chips te maken | Rond 0,5% |
+| Shell en Unilever | VK | Olie en gas, verzorging en voeding | Elk minder dan 0,5% |
+| Samsung | Zuid-Korea | Telefoons en geheugenchips | Minder dan 0,5% |
+| Duizenden andere | Overal | Banken, supermarkten, fabrieken, ziekenhuizen | Elk een heel klein stukje |
+
+De verhoudingen veranderen elke dag mee met de koersen. Zoek de actuele top 10 op in de factsheet van je eigen fonds.
+
+Twee dingen die opvallen:
+
+- **De grootste tien bedrijven zijn samen ongeveer een kwart van het hele fonds.** Breed gespreid over duizenden bedrijven, maar een paar Amerikaanse techreuzen bepalen een groot deel van het resultaat.
+- **TSMC en Samsung zitten in een All-World- of ACWI-fonds, maar niet in een MSCI World-fonds.** MSCI rekent Taiwan en Zuid-Korea tot de opkomende landen. Kies je MSCI World, dan mis je die bedrijven (en bijvoorbeeld ook Chinese bedrijven zoals Tencent en Alibaba), tenzij je er een fonds voor opkomende landen naast zet.
+
 ## Een factsheet lezen
 
 Elk fonds heeft een **factsheet**: één of twee pagina's met de belangrijkste gegevens. Daarnaast is er een **Essentiële-informatiedocument** (ook wel KID of EID), dat wettelijk verplicht is. Hieronder een fictief voorbeeld, regel voor regel uitgelegd.
@@ -104,6 +127,61 @@ Gebruik deze checklist als je twee of meer fondsen naast elkaar legt:
 
 Twee fondsen die dezelfde wereldindex volgen, lijken vaak sterk op elkaar. Maak je niet druk om het verschil tussen 0,12% en 0,20% kosten. Belangrijker is dat je een breed, goedkoop fonds kiest en het volhoudt.
 
+## Zelf een ETF zoeken in 5 stappen
+
+De checklist hierboven helpt als je al een paar fondsen hebt. Maar hoe vind je ze? Zo pak je dat aan met een gratis vergelijkingssite zoals justETF. De stappen werken op vergelijkbare sites hetzelfde.
+
+**Stap 1: Bepaal eerst wát je wilt bezitten.** Niet het fonds, maar de markt. Bijvoorbeeld: "de hele wereld, inclusief opkomende landen", of "ontwikkelde landen, met een apart fonds voor opkomende landen". Dat volgt uit je plan in module 2 en de voorbeeldportefeuilles in de bijlage.
+
+**Stap 2: Zoek op index.** Kies in de ETF-zoeker de index, bijvoorbeeld *FTSE All-World* of *MSCI ACWI*. Je ziet dan alle fondsen die die index volgen. Bij populaire indexen zijn dat er al snel vijf tot vijftien.
+
+**Stap 3: Schrap wat niet past.** Laat fondsen vallen die:
+
+- kleiner zijn dan € 100 miljoen;
+- jonger zijn dan een paar jaar;
+- synthetisch zijn als je liever fysiek wilt;
+- de verkeerde dividendvorm hebben (Acc of Dist, wat je zelf kiest).
+
+**Stap 4: Vergelijk wat overblijft.** Leg de twee of drie overgebleven fondsen naast elkaar: kosten (TER), tracking difference over een paar jaar, fondsgrootte. Op de fondspagina zie je ook de **beurzen en valuta's** waarop het fonds verhandeld wordt. Zoek een notering op Euronext Amsterdam of Xetra (Duitsland) in euro's.
+
+**Stap 5: Check bij je broker.** Zoek het fonds op met de **ISIN** in de app van je broker. Kun je het kopen? Op welke beurs? Zit het in een gratis of goedkope lijst van de broker? Daarover meer in module 4.
+
+### Voorbeeld: drie echte wereld-ETF's naast elkaar
+
+Zo ziet stap 4 eruit met drie bekende fondsen uit de [bijlage](bijlage-voorbeeldportefeuilles.md) (gegevens per 5 november 2026; check altijd de actuele factsheet):
+
+| | VWCE | SSAC | IWDA |
+| --- | --- | --- | --- |
+| Index | FTSE All-World | MSCI ACWI | MSCI World |
+| Aantal bedrijven | ruim 3.500 | ongeveer 2.300 | ongeveer 1.250 |
+| Opkomende landen | Ja | Ja | Nee |
+| Kleinere bedrijven | Ook een deel | Nee, groot en middelgroot | Nee, groot en middelgroot |
+| TER | 0,14% | 0,20% | 0,20% |
+| Dividend | Acc | Acc | Acc |
+| Gevestigd | Ierland | Ierland | Ierland |
+
+Wat lees je hieruit?
+
+- **VWCE en SSAC** doen bijna hetzelfde: de hele wereld in één fonds. VWCE heeft meer kleinere bedrijven en is na de kostenverlaging iets goedkoper.
+- **IWDA** heeft geen opkomende landen. Wie IWDA kiest, zet er vaak een fonds voor opkomende landen naast (bijvoorbeeld EMIM, ongeveer 10 tot 12% van het aandelendeel).
+- Het verschil in kosten is klein: op € 10.000 is 0,14% tegenover 0,20% een verschil van € 6 per jaar. Het belangrijkste is dat je één van deze typen kiest en volhoudt.
+
+Dit is geen advies om een van deze fondsen te kopen. Het laat zien hoe je vergelijkt.
+
+### Overlap: hoeveel heb je dubbel?
+
+Veel beginners kopen een wereld-ETF, een S&P 500-ETF en een tech-ETF erbij, omdat dat "meer spreiding" voelt. Kijk wat er gebeurt met drie bekende bedrijven:
+
+| | Wereld-ETF | S&P 500-ETF | Nasdaq-100-ETF |
+| --- | --- | --- | --- |
+| Nvidia | ✓ | ✓ | ✓ |
+| Apple | ✓ | ✓ | ✓ |
+| Microsoft | ✓ | ✓ | ✓ |
+| ASML | ✓ | – | ✓ (via de Amerikaanse notering) |
+| Nestlé, Toyota | ✓ | – | – |
+
+Met drie fondsen koop je dezelfde Amerikaanse techbedrijven drie keer. Je portefeuille wordt daardoor **minder** gespreid, niet meer. Vergelijkingssites hebben vaak een overlaptool: vul twee fondsen in en je ziet hoeveel procent ze delen. Meer hierover in de bijlage, bij *schijnspreiding*.
+
 ## Pas op voor deze fondsen
 
 Niet elke ETF is geschikt voor beginners:
@@ -111,6 +189,8 @@ Niet elke ETF is geschikt voor beginners:
 - **Thema-ETF's** (bijvoorbeeld alleen AI, schone energie of gaming): weinig spreiding, vaak duurder, en vaak populair vlak na een grote stijging.
 - **Hefboom-ETF's** (leveraged, bijvoorbeeld "2x" of "3x"): bewegen twee of drie keer zo hard als de index, per dag. Op langere termijn kan dat heel anders uitpakken dan je verwacht.
 - **Short-ETF's** (inverse): stijgen als de markt daalt. Bedoeld voor korte termijn.
+
+**Een voorbeeld van een thema-ETF.** Fondsen voor schone energie waren in 2020 razend populair. Een bekende wereldwijde clean-energy-ETF werd dat jaar meer dan twee keer zo veel waard. Veel beginners stapten in begin 2021, vlak bij de top. Daarna daalde het fonds jaren achter elkaar en stond het eind 2023 ruim de helft lager dan die top. Het thema was niet fout: de wereld schakelt echt over op schone energie. Maar de verwachtingen zaten al in de koers. Dat zie je bij thema's vaak: als iedereen erover praat, is een groot deel van de stijging al geweest.
 
 Je herkent ze vaak aan woorden als "leveraged", "2x", "3x", "short" of "inverse" in de naam. Brokers stellen je extra vragen als je ze wilt kopen, omdat het **complexe producten** zijn.
 
@@ -137,6 +217,10 @@ Let op: dit is Sams afweging met fictieve fondsen. In de [bijlage](bijlage-voorb
 - **Vijf wereld-ETF's naast elkaar kopen.** Die bevatten grotendeels dezelfde bedrijven. Meer fondsen is niet meer spreiding.
 - **Niet weten dat een wereldfonds voor ongeveer 70% Amerikaans is.**
 - **Een hefboom- of thema-ETF kopen omdat de naam spannend klinkt.**
+- **Een fonds kiezen omdat je het merk van de aanbieder kent.** Kijk naar de index, kosten en grootte, niet naar de naam.
+- **Een wereld-ETF, S&P 500-ETF en tech-ETF combineren.** Dezelfde bedrijven zitten er meerdere keren in.
+- **Een MSCI World-fonds kiezen en denken dat je de hele wereld hebt.** Opkomende landen zoals China, India en Taiwan zitten er niet in.
+- **Een notering in dollars kopen terwijl er een in euro's is.** Dat kost onnodig wisselkosten.
 
 ## Veelgestelde vragen
 
@@ -148,6 +232,15 @@ De beleggingen van een UCITS-fonds staan apart van de aanbieder, bij een bewaarb
 
 **Accumulerend of distribuerend: wat is beter?**
 Voor vermogen opbouwen kiezen veel mensen accumulerend, dan wordt het dividend automatisch herbelegd. Wil je regelmatig geld ontvangen, dan past distribuerend beter. Voor de belasting in box 3 maakt het in principe niet uit.
+
+**Welke vergelijkingssite gebruik ik?**
+Bekende gratis sites zijn justETF en trackinsight. Ze tonen kosten, grootte, tracking difference, inhoud en de beurzen waar een fonds verhandeld wordt. Gebruik de factsheet van de aanbieder als officiële bron.
+
+**Zit ASML in een wereld-ETF?**
+Ja, maar voor een klein stukje: rond een half procent. In een AEX-ETF weegt ASML veel zwaarder. Zo zie je dat je met een wereldfonds niet afhankelijk bent van één Nederlands bedrijf.
+
+**Moet ik naast een wereld-ETF ook een Nederlandse of Europese ETF kopen?**
+Dat hoeft niet. Nederlandse en Europese bedrijven zitten al in een wereldfonds. Een extra fonds maakt je portefeuille zwaarder in één regio. Doe je het toch, kies dan bewust een vast percentage in je plan.
 
 ## Begrippen uit deze les
 
@@ -164,10 +257,13 @@ Voor vermogen opbouwen kiezen veel mensen accumulerend, dan wordt het dividend a
 | Replicatie | Hoe een fonds de index nabootst: fysiek of synthetisch |
 | UCITS | Europese regels voor fondsen |
 | Tracking difference | Het verschil tussen het rendement van het fonds en de index |
+| Overlap | Het deel van twee fondsen dat uit dezelfde bedrijven bestaat |
+| Top 10 posities | De tien grootste bedrijven in een fonds en hun gewicht |
+| Thema-ETF | Fonds dat alleen in één thema belegt, zoals AI of schone energie |
 
 ## Test jezelf
 
-Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
+Meerkeuzetest: 7 vragen. Kies telkens één antwoord.
 
 **1. Wat betekent 'Acc' achter de naam van een ETF?**
 
@@ -193,6 +289,24 @@ Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
 - b) Omdat de index gewogen is naar marktwaarde
 - c) Omdat het een Amerikaans fonds is
 
+**5. Je wilt ook bedrijven als TSMC en Samsung in je portefeuille. Welk fonds heeft die zeker?**
+
+- a) Een MSCI World-fonds
+- b) Een FTSE All-World- of MSCI ACWI-fonds
+- c) Een S&P 500-fonds
+
+**6. Je hebt al een wereld-ETF. Wat gebeurt er als je er een S&P 500-ETF bij koopt?**
+
+- a) Je spreiding wordt veel beter
+- b) Je koopt grotendeels dezelfde Amerikaanse bedrijven nog een keer
+- c) Er verandert niets
+
+**7. Wat is stap 1 als je zelf een ETF zoekt?**
+
+- a) Het goedkoopste fonds kiezen
+- b) Bepalen welke markt je wilt bezitten
+- c) Kijken welk fonds vorig jaar het meest steeg
+
 <details>
 <summary>Antwoorden</summary>
 
@@ -200,6 +314,9 @@ Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
 2. **b) Bij een actief fonds kiest een manager, een passief fonds volgt een index.** Een passief fonds volgt een index. Bij een actief fonds kiest een manager zelf de beleggingen, en dat kost meestal meer.
 3. **a) De lopende kosten van een fonds per jaar.** De TER zijn de lopende kosten per jaar. Die gaan van je rendement af.
 4. **b) Omdat de index gewogen is naar marktwaarde.** De index weegt bedrijven naar beurswaarde, en Amerikaanse bedrijven vormen het grootste deel van de wereldwijde beurswaarde.
+5. **b) Een FTSE All-World- of MSCI ACWI-fonds.** Taiwan en Zuid-Korea vallen bij MSCI onder opkomende landen. Die zitten in ACWI en FTSE All-World, maar niet in MSCI World of de S&P 500.
+6. **b) Je koopt grotendeels dezelfde Amerikaanse bedrijven nog een keer.** De grote Amerikaanse bedrijven zitten al in je wereld-ETF. Je portefeuille wordt daardoor zwaarder in Amerika en minder gespreid.
+7. **b) Bepalen welke markt je wilt bezitten.** Eerst bepaal je wat je wilt bezitten, bijvoorbeeld de hele wereld. Daarna zoek je op index en vergelijk je fondsen.
 
 </details>
 
@@ -208,6 +325,9 @@ Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
 1. Zoek op een vergelijkingssite (bijvoorbeeld justETF) twee ETF's op die een wereldindex volgen.
 2. Vul voor beide de checklist in.
 3. Schrijf op wat je opvalt. Je hoeft nog niets te kiezen of te kopen.
+4. Doe de 5 stappen voor de markt die bij jouw plan past en vul het **werkblad ETF kiezen** in.
+5. Zoek in de factsheet van je favoriete fonds de top 10 op. Hoeveel procent is dat samen? Welke bedrijven ken je?
+6. Gebruik een overlaptool om je fonds te vergelijken met een S&P 500-ETF. Hoeveel overlap zie je?
 
 ## Videoscript (ongeveer 6 minuten)
 
