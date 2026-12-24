@@ -18,6 +18,7 @@ Kom je in de cursus, bij je broker of in een factsheet een afkorting tegen die j
 | Dist | *Distributing* (distribuerend) | Het fonds keert het dividend uit op je rekening (3.3) |
 | DNB | De Nederlandsche Bank | Nederlandse toezichthouder op de financiële gezondheid van banken en brokers (4.1, 6.2) |
 | DUO | Dienst Uitvoering Onderwijs | Regelt onder meer studiefinanciering en studieschuld (2.1) |
+| EBITDA | *Earnings Before Interest, Taxes, Depreciation and Amortization* | Bedrijfswinst vóór rente, belasting en afschrijvingen. Gebruikt om schuld te vergelijken met wat een bedrijf verdient (3.1) |
 | ECB | Europese Centrale Bank | Bewaakt de inflatie in de eurozone en houdt toezicht op grote banken (1.2, 6.2) |
 | EID | Essentiële-informatiedocument | Nederlandse naam voor het KID (3.3) |
 | ETF | *Exchange Traded Fund* | Beursverhandeld fonds: een mandje beleggingen dat je op de beurs koopt en verkoopt, net als een aandeel (1.1, 3.3) |
@@ -51,18 +52,25 @@ Kom je in de cursus, bij je broker of in een factsheet een afkorting tegen die j
 | Beleggingsplan (bij een broker) | Automatisch elke maand of week een vast bedrag beleggen; ook wel spaarplan (4.4) |
 | Broker | De partij waar je beleggingen koopt en bewaart (4.1) |
 | Buffer | Spaargeld voor onverwachte uitgaven, dat je nooit belegt (2.1) |
+| Concurrentievoordeel | Wat een bedrijf beschermt tegen concurrenten, zoals een sterk merk, patenten of schaal (3.1) |
 | Dividend | Het deel van de winst dat een bedrijf uitkeert aan aandeelhouders (1.1, 3.1) |
 | EUR Hedged | Het valutarisico van een fonds is afgedekt naar de euro (bijlage module 3) |
 | Factsheet | Een of twee pagina's met de belangrijkste gegevens van een fonds (3.3) |
 | Fractioneel beleggen | Een deel van een aandeel of ETF kopen, zodat je hele bedrag belegd wordt (4.1) |
+| Guidance | Engels voor vooruitblik: wat een bedrijf verwacht voor de komende periode (3.1) |
 | Herbalanceren | Je verdeling terugzetten naar wat je in je plan hebt afgesproken (5.3) |
 | Index | Een lijst met bedrijven die samen een markt weergeven, zoals de AEX of de MSCI World (3.3) |
 | Introducing broker | Een broker die klanten binnenbrengt bij een grotere broker, zoals MEXEM bij Interactive Brokers (bijlage module 4) |
+| Investor relations | Deel van de bedrijfswebsite met cijfers, jaarverslagen en presentaties voor beleggers (3.1) |
 | Kernselectie | Bij DEGIRO: een lijst met ETF's die je goedkoper koopt (bijlage module 4) |
 | Limietorder | Een order met een maximumprijs bij kopen (of minimumprijs bij verkopen) (4.3) |
+| Marge | Hoeveel van elke euro omzet overblijft: brutomarge, bedrijfsmarge of nettomarge (3.1) |
 | Marketorder | Een order die direct wordt uitgevoerd tegen de beste prijs op dat moment (4.3) |
+| Netto schuld | Alle leningen van een bedrijf min het geld in kas (3.1) |
 | Notering | Een fonds of aandeel dat op een bepaalde beurs in een bepaalde valuta te koop is (bijlage module 3) |
 | Obligatie | Een lening aan een overheid of bedrijf, waarvoor je rente krijgt (3.2) |
+| Omzet | Alles wat een bedrijf in een jaar verkoopt, vóór kosten (3.1) |
+| Onderliggende groei | Omzetgroei zonder het effect van overnames, verkopen en valuta (3.1) |
 | Opkomende markten (*emerging markets*) | Landen waarvan de economie nog in ontwikkeling is, zoals China, India en Brazilië (3.3) |
 | Rente-op-rente | Rendement dat zelf ook weer rendement oplevert (1.3) |
 | Risicoprofiel | Hoeveel risico bij jou past: defensief, neutraal, offensief of zeer offensief (2.4) |
@@ -71,3 +79,5 @@ Kom je in de cursus, bij je broker of in een factsheet een afkorting tegen die j
 | Ticker | Korte beurscode van een aandeel of fonds, zoals ASML of IWDA. Kan per beurs verschillen (3.1) |
 | Tracking difference | Het verschil tussen het rendement van een fonds en dat van zijn index (3.3) |
 | Volatiliteit | Hoe hard een belegging op en neer beweegt (3.4) |
+| Vrije kasstroom | Geld dat een bedrijf overhoudt na alle kosten en investeringen (3.1) |
+| Vrijekasstroomrendement | Vrije kasstroom gedeeld door marktkapitalisatie (3.1) |

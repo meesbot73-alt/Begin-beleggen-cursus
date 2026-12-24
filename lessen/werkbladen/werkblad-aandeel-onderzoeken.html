@@ -1,0 +1,110 @@
+<style>
+.bbh-wb{font-family:system-ui,-apple-system,sans-serif;color:#0F2A1F;background:#F3F7F4;border:1px solid #CFE9DC;border-radius:14px;padding:20px;max-width:760px;text-align:left;line-height:1.5;box-sizing:border-box}
+.bbh-wb *{box-sizing:border-box}
+.bbh-wb h2{font-size:22px;margin:0 0 4px;color:#0F2A1F}
+.bbh-wb h3{font-size:17px;margin:22px 0 8px;color:#1F6B4A}
+.bbh-wb h4{font-size:15px;margin:14px 0 6px}
+.bbh-wb .intro{margin:0 0 6px;color:#3E5248;font-size:15px}
+.bbh-wb .rij{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;padding:6px 0;border-bottom:1px solid #E3EFE8}
+.bbh-wb .rij label{flex:1 1 220px;font-size:15px}
+.bbh-wb input[type=text],.bbh-wb input[type=number],.bbh-wb select,.bbh-wb textarea{font:inherit;font-size:16px;padding:8px 10px;border:2px solid #CFE9DC;border-radius:8px;background:#fff;color:#0F2A1F;min-height:42px;flex:0 1 220px;width:220px;max-width:100%}
+.bbh-wb textarea{width:100%;flex-basis:100%;min-height:70px}
+.bbh-wb input:focus,.bbh-wb select:focus,.bbh-wb textarea:focus{outline:none;border-color:#1F6B4A}
+.bbh-wb .eur{position:relative;flex:0 1 220px;width:220px;max-width:100%}
+.bbh-wb .eur input{width:100%;padding-left:26px}
+.bbh-wb .eur:before{content:"€";position:absolute;left:10px;top:50%;transform:translateY(-50%);color:#3E5248}
+.bbh-wb .som{font-weight:800;color:#1F6B4A;flex:0 1 220px;text-align:right;font-size:17px}
+.bbh-wb .vink{display:flex;gap:10px;align-items:flex-start;padding:8px 0;font-size:15px}
+.bbh-wb .vink input{width:22px;height:22px;flex:0 0 22px;accent-color:#1F6B4A;margin-top:1px}
+.bbh-wb .kaart{background:#fff;border:1px solid #CFE9DC;border-radius:12px;padding:12px 14px;margin:8px 0}
+.bbh-wb .knoppen{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;align-items:center}
+.bbh-wb button{font:inherit;font-weight:800;border-radius:999px;padding:12px 20px;cursor:pointer;border:2px solid #1F6B4A;background:#fff;color:#1F6B4A;min-height:44px}
+.bbh-wb button.goud{background:#F2C14E;border-color:#F2C14E;color:#0F2A1F}
+.bbh-wb .status{font-size:14px;color:#3E5248}
+.bbh-wb .voorbeeld{font-size:14px;color:#3E5248;background:#CFE9DC;border-radius:10px;padding:10px 12px;margin-top:6px}
+@media print{.bbh-wb{border:0;max-width:none;background:#fff}.bbh-wb .knoppen{display:none}.bbh-wb input,.bbh-wb select,.bbh-wb textarea{border:1px solid #999}}
+</style>
+
+<div class="bbh-wb" data-key="bbh-werkblad-aandeel">
+<h2>Werkblad: Aandeel onderzoeken</h2>
+<p class="intro">Loop de 7 stappen uit les 3.1 door voor één bedrijf. Verhoudingen worden automatisch uitgerekend. Je antwoorden worden bewaard op dit apparaat. Dit is een oefening, geen koopadvies.</p>
+<div class="rij"><label>Ingevuld op</label><input type="text" data-v="datum" aria-label="Ingevuld op" placeholder="bijv. 3-1-2027"></div>
+<h3>Stap 1: Wat doet het bedrijf?</h3>
+<div class="rij"><label>Bedrijf</label><input type="text" data-v="naam" aria-label="Bedrijf"></div>
+<div class="rij"><label>ISIN en beurs</label><input type="text" data-v="isin" aria-label="ISIN en beurs"></div>
+<div class="rij"><label>Wat verkoopt het, aan wie? (twee zinnen)</label><textarea data-v="wat" aria-label="Wat verkoopt het, aan wie? (twee zinnen)"></textarea></div>
+<div class="rij"><label>Grootste onderdeel en % van de omzet</label><input type="text" data-v="onderdeel" aria-label="Grootste onderdeel en % van de omzet"></div>
+<div class="rij"><label>Waar komt de meeste omzet vandaan?</label><input type="text" data-v="regio" aria-label="Waar komt de meeste omzet vandaan?"></div>
+<div class="rij"><label>Omzet vooral eenmalig of terugkerend?</label><select data-v="terug" aria-label="Omzet vooral eenmalig of terugkerend?"><option value="">Kies...</option><option>Eenmalig</option><option>Terugkerend</option><option>Allebei</option></select></div>
+<div class="voorbeeld"><b>Voorbeeld:</b> Unilever: verzorging, schoonmaak en voeding in meer dan 190 landen; vooral terugkerende omzet.</div>
+<h3>Stap 2: Groeit de omzet?</h3>
+<div class="rij"><label>Omzet 5 jaar geleden (miljoen of miljard)</label><span class="eur"><input type="text" inputmode="decimal" data-v="o1" aria-label="Omzet 5 jaar geleden (miljoen of miljard)"></span></div>
+<div class="rij"><label>Omzet laatste jaar (zelfde eenheid)</label><span class="eur"><input type="text" inputmode="decimal" data-v="o5" aria-label="Omzet laatste jaar (zelfde eenheid)"></span></div>
+<div class="rij"><label>Onderliggende groei laatste jaar (%) en deel uit volume</label><input type="text" data-v="ondgroei" aria-label="Onderliggende groei laatste jaar (%) en deel uit volume"></div>
+<div class="rij"><label>Overnames of afsplitsingen die de cijfers vertekenen?</label><input type="text" data-v="overn" aria-label="Overnames of afsplitsingen die de cijfers vertekenen?"></div>
+<div class="rij"><label><b>Groei over die jaren in totaal</b></label><span class="som" data-deel="o5/o1" data-fmt="groei">–</span></div>
+<div class="voorbeeld"><b>Voorbeeld:</b> Unilever 2025: omzet € 50,5 mld, onderliggend +3,5%, waarvan 1,5% volume. IJsjestak afgesplitst.</div>
+<h3>Stap 3: Hoeveel blijft er over?</h3>
+<div class="rij"><label>Bedrijfswinst laatste jaar</label><span class="eur"><input type="text" inputmode="decimal" data-v="bw" aria-label="Bedrijfswinst laatste jaar"></span></div>
+<div class="rij"><label>Nettowinst laatste jaar</label><span class="eur"><input type="text" inputmode="decimal" data-v="nw" aria-label="Nettowinst laatste jaar"></span></div>
+<div class="rij"><label>Marge van 1 of 2 concurrenten (%)</label><input type="text" data-v="margesector" aria-label="Marge van 1 of 2 concurrenten (%)"></div>
+<div class="rij"><label>Marge de laatste jaren</label><select data-v="margetrend" aria-label="Marge de laatste jaren"><option value="">Kies...</option><option>Stijgend</option><option>Gelijk</option><option>Dalend</option><option>Wisselend</option></select></div>
+<div class="rij"><label><b>Bedrijfsmarge</b></label><span class="som" data-deel="bw/o5" data-fmt="pct">–</span></div>
+<div class="rij"><label><b>Nettomarge</b></label><span class="som" data-deel="nw/o5" data-fmt="pct">–</span></div>
+<div class="voorbeeld"><b>Voorbeeld:</b> Unilever: bedrijfsmarge 20,0% (zonder eenmalige posten), stijgend.</div>
+<h3>Stap 4: Hoeveel schuld?</h3>
+<div class="rij"><label>Netto schuld (leningen min kas)</label><span class="eur"><input type="text" inputmode="decimal" data-v="schuld" aria-label="Netto schuld (leningen min kas)"></span></div>
+<div class="rij"><label>Bedrijfswinst vóór afschrijvingen (EBITDA)</label><span class="eur"><input type="text" inputmode="decimal" data-v="ebitda" aria-label="Bedrijfswinst vóór afschrijvingen (EBITDA)"></span></div>
+<div class="rij"><label><b>Schuld ÷ bedrijfswinst vóór afschrijvingen</b></label><span class="som" data-deel="schuld/ebitda" data-fmt="x">–</span></div>
+<div class="voorbeeld"><b>Voorbeeld:</b> Unilever: netto schuld € 23,1 mld, ongeveer 2,0 keer. Onder 2 rustig, 2 tot 3 normaal, boven 3 à 4 spannend.</div>
+<h3>Stap 5: Komt er echt geld binnen?</h3>
+<div class="rij"><label>Vrije kasstroom laatste jaar</label><span class="eur"><input type="text" inputmode="decimal" data-v="fcf" aria-label="Vrije kasstroom laatste jaar"></span></div>
+<div class="rij"><label><b>Vrije kasstroom ÷ nettowinst</b></label><span class="som" data-deel="fcf/nw" data-fmt="x">–</span></div>
+<div class="voorbeeld"><b>Voorbeeld:</b> Unilever: vrije kasstroom € 5,9 mld, ongeveer gelijk aan de winst. Rond 1 of hoger is een goed teken.</div>
+<h3>Stap 6: Is de prijs redelijk?</h3>
+<div class="rij"><label>Koers nu</label><span class="eur"><input type="text" inputmode="decimal" data-v="koers" aria-label="Koers nu"></span></div>
+<div class="rij"><label>Winst per aandeel</label><span class="eur"><input type="text" inputmode="decimal" data-v="wpa" aria-label="Winst per aandeel"></span></div>
+<div class="rij"><label>Dividend per aandeel per jaar</label><span class="eur"><input type="text" inputmode="decimal" data-v="div" aria-label="Dividend per aandeel per jaar"></span></div>
+<div class="rij"><label>Marktkapitalisatie (zelfde eenheid als hierboven)</label><span class="eur"><input type="text" inputmode="decimal" data-v="mcap" aria-label="Marktkapitalisatie (zelfde eenheid als hierboven)"></span></div>
+<div class="rij"><label>K/W van de sector of concurrenten</label><input type="text" data-v="kwsector" aria-label="K/W van de sector of concurrenten"></div>
+<div class="rij"><label>K/W van dit bedrijf in eerdere jaren</label><input type="text" data-v="kwhist" aria-label="K/W van dit bedrijf in eerdere jaren"></div>
+<div class="rij"><label><b>K/W</b></label><span class="som" data-deel="koers/wpa" data-fmt="x">–</span></div>
+<div class="rij"><label><b>Dividendrendement</b></label><span class="som" data-deel="div/koers" data-fmt="pct">–</span></div>
+<div class="rij"><label><b>Vrijekasstroomrendement</b></label><span class="som" data-deel="fcf/mcap" data-fmt="pct">–</span></div>
+<div class="voorbeeld"><b>Voorbeeld:</b> Unilever: winst per aandeel € 2,59. Bij een koers van € 52 (voorbeeld) is de K/W ongeveer 20.</div>
+<h3>Stap 7: Voordeel en risico&#x27;s</h3>
+<div class="rij"><label>Belangrijkste concurrentievoordeel</label><select data-v="moat" aria-label="Belangrijkste concurrentievoordeel"><option value="">Kies...</option><option>Sterk merk</option><option>Overstappen is lastig</option><option>Technologie of patenten</option><option>Schaal</option><option>Netwerk</option><option>Geen duidelijk voordeel</option></select></div>
+<div class="rij"><label>De drie grootste risico&#x27;s</label><textarea data-v="risico" aria-label="De drie grootste risico&#x27;s"></textarea></div>
+<div class="rij"><label>Doet het bestuur wat het eerder beloofde?</label><textarea data-v="mgmt" aria-label="Doet het bestuur wat het eerder beloofde?"></textarea></div>
+<div class="voorbeeld"><b>Voorbeeld:</b> Unilever: sterke merken en schaal. Risico&#x27;s: winkelmerken, valuta, lange periode van zwakke groei.</div>
+<h3>Mijn conclusie in drie zinnen</h3>
+<div class="rij"><label>1. Waarom is dit een sterk bedrijf (of niet)?</label><textarea data-v="c1" aria-label="1. Waarom is dit een sterk bedrijf (of niet)?"></textarea></div>
+<div class="rij"><label>2. Wat moet er gebeuren om de huidige koers waar te maken?</label><textarea data-v="c2" aria-label="2. Wat moet er gebeuren om de huidige koers waar te maken?"></textarea></div>
+<div class="rij"><label>3. Wanneer klopt mijn verhaal niet meer?</label><textarea data-v="c3" aria-label="3. Wanneer klopt mijn verhaal niet meer?"></textarea></div>
+<label class="vink"><input type="checkbox" data-v="nietdoel"><span>Als ik koop, is het uit mijn speelpot (max. 5 tot 10%) en niet met geld voor een doel.</span></label>
+<div class="knoppen"><button type="button" class="goud pdf">Opslaan als PDF of printen</button><button type="button" class="leeg">Alles wissen</button><span class="status">Je antwoorden worden automatisch bewaard op dit apparaat.</span></div>
+</div>
+<script>
+(function(){
+var root=document.currentScript.previousElementSibling, KEY=root.getAttribute('data-key');
+var st=root.querySelector('.status'), velden=root.querySelectorAll('[data-v]');
+function lees(){var d={};velden.forEach(function(e){d[e.getAttribute('data-v')]=e.type==='checkbox'?e.checked:e.value;});return d;}
+function num(id){var e=root.querySelector('[data-v="'+id+'"]');if(!e)return NaN;var s=String(e.value).trim();if(!s)return NaN;if(s.indexOf(',')>=0)s=s.replace(/\./g,'').replace(',','.');return parseFloat(s);}
+function reken(){root.querySelectorAll('[data-deel]').forEach(function(o){
+  var p=o.getAttribute('data-deel').split('/'),a=num(p[0]),b=num(p[1]),f=o.getAttribute('data-fmt'),r;
+  if(isNaN(a)||isNaN(b)||b===0){o.textContent='–';return;}
+  if(f==='pct')r=(a/b*100).toLocaleString('nl-NL',{maximumFractionDigits:1})+'%';
+  else if(f==='groei')r=((a-b)/b*100).toLocaleString('nl-NL',{maximumFractionDigits:1})+'%';
+  else r=(a/b).toLocaleString('nl-NL',{maximumFractionDigits:1})+' keer';
+  o.textContent=r;});}
+function bewaar(){try{localStorage.setItem(KEY,JSON.stringify(lees()));st.textContent='Automatisch bewaard op dit apparaat.';}catch(e){st.textContent='Bewaren lukt hier niet. Sla je werkblad op als PDF.';}}
+try{var d=JSON.parse(localStorage.getItem(KEY)||'null');if(d){velden.forEach(function(e){var k=e.getAttribute('data-v');if(k in d){if(e.type==='checkbox')e.checked=!!d[k];else e.value=d[k];}});st.textContent='Je eerdere antwoorden zijn teruggezet.';}}catch(e){}
+root.addEventListener('input',function(){reken();bewaar();});
+root.addEventListener('change',function(){reken();bewaar();});
+reken();
+root.querySelector('.pdf').onclick=function(){window.print();};
+root.querySelector('.leeg').onclick=function(){if(!confirm('Weet je zeker dat je alles wilt wissen?'))return;velden.forEach(function(e){if(e.type==='checkbox')e.checked=false;else e.value='';});try{localStorage.removeItem(KEY);}catch(e){}reken();st.textContent='Werkblad leeggemaakt.';};
+function stuurHoogte(){try{var h=document.documentElement.scrollHeight;if(window.frameElement){window.frameElement.style.height=h+'px';}parent.postMessage({bbhHoogte:h},'*');}catch(e){}}
+new ResizeObserver(stuurHoogte).observe(document.body);stuurHoogte();
+})();
+</script>
