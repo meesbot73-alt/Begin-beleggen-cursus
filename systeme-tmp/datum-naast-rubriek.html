@@ -1,0 +1,8 @@
+<script id="bbh-datum-script">
+(function(){var R=/^(maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag)\s+(\d{1,2}\s+\S+\s+\d{4})$/i;
+function fix(){document.querySelectorAll('a[href*="/category/"]').forEach(function(c){var lab=c.parentElement;if(!lab||lab.getAttribute('data-bbh-d'))return;var card=lab.parentElement;if(!card)return;
+var kids=[].slice.call(card.children);var d=kids.filter(function(k){return R.test((k.textContent||'').trim())})[0];if(!d)return;
+var m=d.textContent.trim().match(R);var s=document.createElement('span');s.textContent=' · '+m[2];s.style.cssText='color:inherit;font:inherit;white-space:nowrap';lab.appendChild(s);lab.setAttribute('data-bbh-d','1');d.style.display='none';});}
+fix();document.addEventListener('DOMContentLoaded',fix);window.addEventListener('load',fix);
+new MutationObserver(function(){fix()}).observe(document.documentElement,{childList:true,subtree:true});})();
+</script>
