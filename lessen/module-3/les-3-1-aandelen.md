@@ -90,6 +90,15 @@ Omzet zegt niets als alles opgaat aan kosten. Daarom kijk je naar de **marge**: 
 
 Een rekenvoorbeeld met De Gouden Korst: omzet € 100 miljoen, bedrijfswinst € 12 miljoen, nettowinst € 8 miljoen. De bedrijfsmarge is 12%, de nettomarge 8%.
 
+Hoe verschillend dat kan zijn, zie je bij vier bekende bedrijven (nettomarge over 2025, uit hun jaarcijfers):
+
+| Bedrijf | Sector | Nettomarge 2025 (ongeveer) |
+| --- | --- | --- |
+| ASML | Chipmachines | 29% |
+| Unilever | Verzorging en voeding | 11% |
+| Shell | Olie en gas | 7% |
+| Randstad | Uitzendwerk | 1% |
+
 Wat is een goede marge? Dat verschilt per sector. Een supermarkt houdt vaak maar een paar procent over, een softwarebedrijf soms meer dan 30%. **Vergelijk daarom altijd met bedrijven uit dezelfde sector** en met het bedrijf zelf in eerdere jaren. Een marge die jaar na jaar stijgt, is een goed teken. Een marge die daalt, vraagt om uitleg.
 
 ### Stap 4: Hoeveel schuld heeft het bedrijf?

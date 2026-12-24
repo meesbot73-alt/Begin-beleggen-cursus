@@ -6,7 +6,7 @@ Deze module is gratis, zodat je kunt proeven hoe de cursus werkt.
 
 | Les | Onderwerp | Tijd |
 | --- | --- | --- |
-| [1.1](les-1-1-sparen-versus-beleggen.md) | Sparen versus beleggen | 12 min + video 5 min |
+| [1.1](les-1-1-sparen-versus-beleggen.md) | Sparen versus beleggen | 15 min + video 5 min |
 | [1.2](les-1-2-inflatie.md) | Inflatie: waarom geld op de bank minder waard wordt | 12 min + video 5 min |
 | [1.3](les-1-3-rente-op-rente.md) | Het effect van rente-op-rente en tijd | 14 min + video 6 min |
 

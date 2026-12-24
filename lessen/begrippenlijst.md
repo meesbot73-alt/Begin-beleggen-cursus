@@ -48,11 +48,15 @@ Kom je in de cursus, bij je broker of in een factsheet een afkorting tegen die j
 | Begrip | Betekenis |
 | --- | --- |
 | Aandeel | Een klein stukje eigendom van een bedrijf (3.1) |
+| Afwikkeling | Het afhandelen van een aankoop of verkoop door de beurs, waarna geld en stukken definitief zijn overgeboekt (4.3) |
 | Assetallocatie | Hoe je je geld verdeelt over aandelen, obligaties en sparen (2.4) |
+| Beleggingsdagboek | Notities over waarom je iets kocht en wanneer je verkoopt (5.1) |
 | Beleggingsplan (bij een broker) | Automatisch elke maand of week een vast bedrag beleggen; ook wel spaarplan (4.4) |
 | Broker | De partij waar je beleggingen koopt en bewaart (4.1) |
+| Bronbelasting | Belasting die een land inhoudt op dividend dat naar het buitenland gaat, zoals 15% in de VS (3.5, 6.1) |
 | Buffer | Spaargeld voor onverwachte uitgaven, dat je nooit belegt (2.1) |
 | Concurrentievoordeel | Wat een bedrijf beschermt tegen concurrenten, zoals een sterk merk, patenten of schaal (3.1) |
+| Dagorder | Order die aan het eind van de handelsdag vervalt (4.3) |
 | Dividend | Het deel van de winst dat een bedrijf uitkeert aan aandeelhouders (1.1, 3.1) |
 | EUR Hedged | Het valutarisico van een fonds is afgedekt naar de euro (bijlage module 3) |
 | Factsheet | Een of twee pagina's met de belangrijkste gegevens van een fonds (3.3) |
@@ -71,11 +75,17 @@ Kom je in de cursus, bij je broker of in een factsheet een afkorting tegen die j
 | Obligatie | Een lening aan een overheid of bedrijf, waarvoor je rente krijgt (3.2) |
 | Omzet | Alles wat een bedrijf in een jaar verkoopt, vóór kosten (3.1) |
 | Onderliggende groei | Omzetgroei zonder het effect van overnames, verkopen en valuta (3.1) |
+| Openingsveiling | Begin van de handelsdag, waarin alle nachtorders tegen één prijs worden verwerkt (4.3) |
 | Opkomende markten (*emerging markets*) | Landen waarvan de economie nog in ontwikkeling is, zoals China, India en Brazilië (3.3) |
+| Overlap | Het deel van twee fondsen dat uit dezelfde bedrijven bestaat (3.3) |
 | Rente-op-rente | Rendement dat zelf ook weer rendement oplevert (1.3) |
 | Risicoprofiel | Hoeveel risico bij jou past: defensief, neutraal, offensief of zeer offensief (2.4) |
 | Schijnspreiding | Meerdere fondsen die grotendeels dezelfde bedrijven bevatten (3.4) |
+| Speelpot | Klein deel van je beleggingen (max. 5 tot 10%) voor losse aandelen (5.1) |
 | Spread | Het verschil tussen de koop- en verkoopprijs op de beurs (3.5) |
+| Stop-limietorder | Order die een limietorder wordt zodra de koers een grens raakt (4.3) |
+| Stoplossorder | Order die automatisch verkoopt zodra de koers onder een grens zakt (4.3) |
+| Thema-ETF | Fonds dat alleen in één thema belegt, zoals AI of schone energie (3.3) |
 | Ticker | Korte beurscode van een aandeel of fonds, zoals ASML of IWDA. Kan per beurs verschillen (3.1) |
 | Tracking difference | Het verschil tussen het rendement van een fonds en dat van zijn index (3.3) |
 | Volatiliteit | Hoe hard een belegging op en neer beweegt (3.4) |

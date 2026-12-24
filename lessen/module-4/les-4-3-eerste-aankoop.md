@@ -95,6 +95,8 @@ In dit voorbeeld gebruiken we een fictief fonds. Hoe echte fondsen heten en welk
 
 Klopt het niet? Annuleren en opnieuw. Klopt het wel? Bevestigen.
 
+Tip: vul de eerste keren het **orderbriefje** in (bijlage bij deze module). Dan heb je alles al op papier voordat je de app opent.
+
 📷 *Schermvoorbeeld: orderoverzicht*
 
 ## Stap 6: Check of je order is uitgevoerd
