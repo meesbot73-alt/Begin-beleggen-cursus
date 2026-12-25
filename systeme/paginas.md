@@ -61,7 +61,7 @@ Beleggen Begint Hier
 
 **Kop:** Van spaarrekening naar je eerste belegging. Stap voor stap.
 
-> **Nieuwe kop (gekozen door Mees, 24-12-2026), live zetten zodra de uitgebreide lessen in Systeme staan:** De complete basis van beleggen. Van spaarrekening tot je eigen ETF's en aandelen.
+> **Nieuwe kop (gekozen door Mees, 24-12-2026), live sinds 25-12-2026 op verzoek van Mees:** De complete basis van beleggen. Van spaarrekening tot je eigen ETF's en aandelen.
 > **Nieuwe tekst eronder:** In 6 modules en 21 uitgebreide lessen leer je waarom beleggen slim is, hoe je zelf een ETF kiest en een bedrijf onderzoekt, hoe je je eerste aankoop doet en hoe je een plan volhoudt. Met echte voorbeelden van bedrijven zoals ASML, Unilever en Shell.
 
 **Tekst:** In 6 modules leer je waarom beleggen slim is, hoeveel jij kunt missen, welke broker bij je past en hoe je je eerste aankoop doet. Zonder jargon, met een plan dat je volhoudt.
