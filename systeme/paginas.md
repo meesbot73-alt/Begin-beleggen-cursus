@@ -74,7 +74,7 @@ Beleggen Begint Hier
 
 **Drie blokken:**
 - **€ 0** · Geen voorkennis nodig. We beginnen bij de vraag: waarom zou je überhaupt beleggen?
-- **€ 25** · Per maand is genoeg. Je leert beleggen met kleine bedragen, zonder dat kosten alles opeten.
+- **€ 50 tot € 100** · Per maand kan al. Je hoeft niet met veel te beginnen: kies een bedrag waar jij je goed bij voelt, zonder dat kosten alles opeten. *(aangepast op verzoek van Mees, live 25-12-2026; was € 25)*
 - **1 plan** · Dat je echt volhoudt. Met regels voor als de beurs daalt, zodat je niet in paniek verkoopt.
 
 **Wat je leert: zes modules, van waarom naar je eerste aankoop**
