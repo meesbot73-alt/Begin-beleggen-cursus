@@ -1,6 +1,6 @@
 # Les 3.5: Kosten en hun invloed op je rendement
 
-**Leestijd:** ongeveer 13 minuten · **Video:** ongeveer 5 minuten
+**Leestijd:** ongeveer 18 minuten · **Video:** ongeveer 5 minuten
 
 ## In het kort
 
@@ -101,6 +101,25 @@ Het verschil van 0,8% per jaar kost Sam in dit voorbeeld ruim **€ 70.000**.
 
 Brokers moeten je elk jaar een **kostenoverzicht** sturen met alle kosten in euro's en procenten. Bekijk dat altijd.
 
+### Rekenvoorbeeld: wat kost een los Amerikaans aandeel echt?
+
+Stel: je koopt voor € 1.000 aandelen van een Amerikaans bedrijf, zoals Apple of Coca-Cola, op een Amerikaanse beurs. Je broker rekent geen valuta automatisch om zonder kosten, maar 0,25% wisselkosten. Je houdt het aandeel drie jaar en verkoopt dan weer voor € 1.000 (om het simpel te houden).
+
+| Kostenpost | Bij aankoop | Bij verkoop | Totaal |
+| --- | --- | --- | --- |
+| Transactiekosten (voorbeeld) | € 2 | € 2 | € 4 |
+| Wisselkosten 0,25% | € 2,50 | € 2,50 | € 5 |
+| Spread (klein bij grote aandelen, bijvoorbeeld 0,05%) | € 0,50 | € 0,50 | € 1 |
+| **Totaal** | | | **€ 10, dus 1% van je inleg** |
+
+Over drie jaar is dat ongeveer 0,33% per jaar, meer dan de TER van een wereld-ETF. Bij kleinere bedragen wordt het percentage nog hoger: met € 200 betaal je met dezelfde vaste kosten al snel 3% of meer. Kijk in de [brokerbijlage](../module-4/bijlage-brokervergelijking.md) wat je eigen broker rekent.
+
+### Dividend en buitenlandse belasting: een kostenpost die je niet ziet
+
+Keert een Amerikaans bedrijf dividend uit, dan houdt Amerika daar 15% belasting op in (als je bij je broker het W-8BEN-formulier hebt ingevuld, anders 30%). Hoe je dat met de Nederlandse belasting verrekent, lees je in les 6.1.
+
+Bij een ETF gebeurt iets vergelijkbaars binnen het fonds. Een Iers fonds betaalt 15% Amerikaanse belasting over de dividenden die het ontvangt. Bij een dividendrendement van ongeveer 1,5% op het Amerikaanse deel kost dat zo'n 0,2% per jaar. Dat zie je niet in de TER, maar wel in de tracking difference. Het is een van de redenen dat Ierse fondsen populair zijn: bij een fonds uit een land zonder belastingverdrag zou het 30% zijn.
+
 ## Hoe houd je kosten laag?
 
 1. Kies brede, goedkope indexfondsen of ETF's.
@@ -115,6 +134,8 @@ Brokers moeten je elk jaar een **kostenoverzicht** sturen met alle kosten in eur
 - **"Gratis" geloven.** Bijna niets is helemaal gratis.
 - **Kosten niet opnieuw checken.** Brokers passen hun tarieven aan. Kijk elk jaar naar je kostenoverzicht.
 - **Te veel handelen.** Elke order kost geld, en vaak ook rendement door slechte timing.
+- **Losse buitenlandse aandelen kopen met kleine bedragen.** Vaste kosten en wisselkosten zijn dan al snel een paar procent.
+- **Een notering in dollars kiezen terwijl er een in euro's is.** Je betaalt wisselkosten bij kopen én verkopen.
 
 ## Veelgestelde vragen
 
@@ -140,7 +161,7 @@ Op de tarievenpagina op de website, en in het essentiële-informatiedocument van
 
 ## Test jezelf
 
-Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
+Meerkeuzetest: 5 vragen. Kies telkens één antwoord.
 
 **1. Je belegt € 50 per maand en betaalt € 2 per order. Hoeveel procent kosten is dat per aankoop?**
 
@@ -166,6 +187,12 @@ Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
 - b) De kosten
 - c) De koers
 
+**5. Je koopt voor € 1.000 een Amerikaans aandeel met 0,25% wisselkosten. Wat betaal je aan wisselkosten bij kopen én later verkopen (voor ongeveer € 1.000)?**
+
+- a) € 2,50
+- b) € 5
+- c) € 25
+
 <details>
 <summary>Antwoorden</summary>
 
@@ -173,6 +200,7 @@ Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
 2. **a) Omdat het bedrag meegroeit met je vermogen.** Een percentage van een klein vermogen is weinig. Groeit je vermogen, dan groeit het bedrag aan kosten mee.
 3. **c) Het is het verschil tussen bied- en laatprijs op de markt.** De spread is geen kostenpost van de broker, maar van de markt zelf.
 4. **b) De kosten.** Rendement is onzeker, kosten zijn zeker. Kosten laag houden is een van de weinige dingen die je zelf bepaalt.
+5. **b) € 5.** 0,25% van € 1.000 is € 2,50 bij aankoop en nog eens € 2,50 bij verkoop: samen € 5.
 
 </details>
 

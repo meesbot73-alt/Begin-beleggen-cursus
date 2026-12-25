@@ -1,0 +1,75 @@
+<style>
+.bbh-wb{font-family:system-ui,-apple-system,sans-serif;color:#0F2A1F;background:#F3F7F4;border:1px solid #CFE9DC;border-radius:14px;padding:20px;max-width:760px;text-align:left;line-height:1.5;box-sizing:border-box}
+.bbh-wb *{box-sizing:border-box}
+.bbh-wb h2{font-size:22px;margin:0 0 4px;color:#0F2A1F}
+.bbh-wb h3{font-size:17px;margin:22px 0 8px;color:#1F6B4A}
+.bbh-wb h4{font-size:15px;margin:14px 0 6px}
+.bbh-wb .intro{margin:0 0 6px;color:#3E5248;font-size:15px}
+.bbh-wb .rij{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;padding:6px 0;border-bottom:1px solid #E3EFE8}
+.bbh-wb .rij label{flex:1 1 220px;font-size:15px}
+.bbh-wb input[type=text],.bbh-wb input[type=number],.bbh-wb select,.bbh-wb textarea{font:inherit;font-size:16px;padding:8px 10px;border:2px solid #CFE9DC;border-radius:8px;background:#fff;color:#0F2A1F;min-height:42px;flex:0 1 220px;width:220px;max-width:100%}
+.bbh-wb textarea{width:100%;flex-basis:100%;min-height:70px}
+.bbh-wb input:focus,.bbh-wb select:focus,.bbh-wb textarea:focus{outline:none;border-color:#1F6B4A}
+.bbh-wb .eur{position:relative;flex:0 1 220px;width:220px;max-width:100%}
+.bbh-wb .eur input{width:100%;padding-left:26px}
+.bbh-wb .eur:before{content:"€";position:absolute;left:10px;top:50%;transform:translateY(-50%);color:#3E5248}
+.bbh-wb .som{font-weight:800;color:#1F6B4A;flex:0 1 220px;text-align:right;font-size:17px}
+.bbh-wb .vink{display:flex;gap:10px;align-items:flex-start;padding:8px 0;font-size:15px}
+.bbh-wb .vink input{width:22px;height:22px;flex:0 0 22px;accent-color:#1F6B4A;margin-top:1px}
+.bbh-wb .kaart{background:#fff;border:1px solid #CFE9DC;border-radius:12px;padding:12px 14px;margin:8px 0}
+.bbh-wb .knoppen{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;align-items:center}
+.bbh-wb button{font:inherit;font-weight:800;border-radius:999px;padding:12px 20px;cursor:pointer;border:2px solid #1F6B4A;background:#fff;color:#1F6B4A;min-height:44px}
+.bbh-wb button.goud{background:#F2C14E;border-color:#F2C14E;color:#0F2A1F}
+.bbh-wb .status{font-size:14px;color:#3E5248}
+.bbh-wb .voorbeeld{font-size:14px;color:#3E5248;background:#CFE9DC;border-radius:10px;padding:10px 12px;margin-top:6px}
+@media print{.bbh-wb{border:0;max-width:none;background:#fff}.bbh-wb .knoppen{display:none}.bbh-wb input,.bbh-wb select,.bbh-wb textarea{border:1px solid #999}}
+</style>
+
+
+<div class="bbh-wb" data-key="bbh-orderbriefje">
+<h2>Orderbriefje</h2>
+<p class="intro">Vul dit in voordat je op Kopen of Verkopen drukt (les 4.3). Je antwoorden worden bewaard op dit apparaat.</p>
+<div class="rij"><label>Wat koop of verkoop ik? (naam)</label><input type="text" data-v="wat" aria-label="Wat koop of verkoop ik? (naam)" placeholder=""></div>
+<div class="rij"><label>ISIN</label><input type="text" data-v="isin" aria-label="ISIN" placeholder=""></div>
+<div class="rij"><label>Kopen of verkopen</label><select data-v="kv" aria-label="Kopen of verkopen"><option value="">Kies...</option><option>Kopen</option><option>Verkopen</option></select></div>
+<div class="rij"><label>Beurs en valuta</label><input type="text" data-v="beurs" aria-label="Beurs en valuta" placeholder="bijv. Euronext Amsterdam, EUR"></div>
+<div class="rij"><label>Biedprijs en laatprijs nu</label><input type="text" data-v="bied" aria-label="Biedprijs en laatprijs nu" placeholder=""></div>
+<div class="rij"><label>Ordertype</label><select data-v="type" aria-label="Ordertype"><option value="">Kies...</option><option>Limiet</option><option>Market (bestens)</option><option>Stoploss</option><option>Stop-limiet</option></select></div>
+<div class="rij"><label>Mijn limiet (net boven de laatprijs bij kopen, net onder de biedprijs bij verkopen)</label><input type="text" data-v="limiet" aria-label="Mijn limiet (net boven de laatprijs bij kopen, net onder de biedprijs bij verkopen)" placeholder=""></div>
+<div class="rij"><label>Geldigheid</label><select data-v="geldig" aria-label="Geldigheid"><option value="">Kies...</option><option>Dag</option><option>Tot annulering</option></select></div>
+<div class="rij"><label>Aantal stukken of bedrag</label><input type="text" data-v="aantal" aria-label="Aantal stukken of bedrag" placeholder=""></div>
+<div class="rij"><label>Kosten volgens het overzicht</label><input type="text" data-v="kosten" aria-label="Kosten volgens het overzicht" placeholder=""></div>
+<div class="rij"><label>Waarom doe ik dit? (past het in mijn plan?)</label><textarea data-v="reden" aria-label="Waarom doe ik dit? (past het in mijn plan?)"></textarea></div>
+<h3>Check voordat je bevestigt</h3>
+<label class="vink"><input type="checkbox" data-v="c0"><span>Mijn buffer is vol en dit is geld dat ik 5 jaar of langer kan missen.</span></label>
+<label class="vink"><input type="checkbox" data-v="c1"><span>Ik heb het fonds of aandeel opgezocht met de ISIN, niet alleen op naam.</span></label>
+<label class="vink"><input type="checkbox" data-v="c2"><span>Bij een los aandeel: ik heb het werkblad Aandeel onderzoeken ingevuld en het past in mijn speelpot.</span></label>
+<label class="vink"><input type="checkbox" data-v="c3"><span>De beurs is open en het is niet het eerste half uur na opening.</span></label>
+<label class="vink"><input type="checkbox" data-v="c4"><span>Ik heb het overzicht gecontroleerd voordat ik bevestig.</span></label>
+<label class="vink"><input type="checkbox" data-v="c5"><span>Na uitvoering: ik heb de orderbevestiging bewaard en mijn overzicht bijgewerkt.</span></label>
+<div class="voorbeeld"><b>Voorbeeld Sam:</b> aandelen-ETF, ISIN uit de bijlage, kopen, Euronext Amsterdam in euro's, bied € 32,38 / laat € 32,42, limiet € 32,45, dagorder, € 120 (fractioneel), kosten € 1.</div>
+<div class="knoppen"><button type="button" class="goud pdf">Opslaan als PDF of printen</button><button type="button" class="leeg">Alles wissen</button><span class="status">Je antwoorden worden automatisch bewaard op dit apparaat.</span></div></div>
+<script>
+(function(){
+var root=document.currentScript.previousElementSibling, KEY=root.getAttribute('data-key');
+var st=root.querySelector('.status'), velden=root.querySelectorAll('[data-v]');
+function lees(){var d={};velden.forEach(function(e){d[e.getAttribute('data-v')]=e.type==='checkbox'?e.checked:e.value;});return d;}
+function num(id){var e=root.querySelector('[data-v="'+id+'"]');if(!e)return NaN;var s=String(e.value).trim();if(!s)return NaN;if(s.indexOf(',')>=0)s=s.replace(/\./g,'').replace(',','.');return parseFloat(s);}
+function reken(){root.querySelectorAll('[data-deel]').forEach(function(o){
+  var p=o.getAttribute('data-deel').split('/'),a=num(p[0]),b=num(p[1]),f=o.getAttribute('data-fmt'),r;
+  if(isNaN(a)||isNaN(b)||b===0){o.textContent='–';return;}
+  if(f==='pct')r=(a/b*100).toLocaleString('nl-NL',{maximumFractionDigits:1})+'%';
+  else if(f==='groei')r=((a-b)/b*100).toLocaleString('nl-NL',{maximumFractionDigits:1})+'%';
+  else r=(a/b).toLocaleString('nl-NL',{maximumFractionDigits:1})+' keer';
+  o.textContent=r;});}
+function bewaar(){try{localStorage.setItem(KEY,JSON.stringify(lees()));st.textContent='Automatisch bewaard op dit apparaat.';}catch(e){st.textContent='Bewaren lukt hier niet. Sla je werkblad op als PDF.';}}
+try{var d=JSON.parse(localStorage.getItem(KEY)||'null');if(d){velden.forEach(function(e){var k=e.getAttribute('data-v');if(k in d){if(e.type==='checkbox')e.checked=!!d[k];else e.value=d[k];}});st.textContent='Je eerdere antwoorden zijn teruggezet.';}}catch(e){}
+root.addEventListener('input',function(){reken();bewaar();});
+root.addEventListener('change',function(){reken();bewaar();});
+reken();
+root.querySelector('.pdf').onclick=function(){window.print();};
+root.querySelector('.leeg').onclick=function(){if(!confirm('Weet je zeker dat je alles wilt wissen?'))return;velden.forEach(function(e){if(e.type==='checkbox')e.checked=false;else e.value='';});try{localStorage.removeItem(KEY);}catch(e){}reken();st.textContent='Werkblad leeggemaakt.';};
+function stuurHoogte(){try{var h=document.documentElement.scrollHeight;if(window.frameElement){window.frameElement.style.height=h+'px';}parent.postMessage({bbhHoogte:h},'*');}catch(e){}}
+new ResizeObserver(stuurHoogte).observe(document.body);stuurHoogte();
+})();
+</script>

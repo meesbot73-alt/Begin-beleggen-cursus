@@ -1,6 +1,6 @@
 # Les 3.2: Wat is een obligatie?
 
-**Leestijd:** ongeveer 13 minuten · **Video:** ongeveer 5 minuten
+**Leestijd:** ongeveer 18 minuten · **Video:** ongeveer 5 minuten
 
 ## In het kort
 
@@ -66,6 +66,22 @@ Dat verklaart wat er in **2022** gebeurde. De rente steeg in korte tijd heel har
 
 Bureaus zoals S&P, Moody's en Fitch geven een cijfer voor hoe betrouwbaar een lener is. AAA is het hoogst. Alles van BBB en hoger heet **investment grade**. Lager dan BBB heet **high yield** of, minder vriendelijk, junk. Nederland en Duitsland hebben een AAA-rating.
 
+### Voorbeeld: aan wie leen je geld in een obligatie-ETF?
+
+Neem een fonds met staatsobligaties uit de eurozone, zoals IEGA uit de [bijlage](bijlage-voorbeeldportefeuilles.md). Daarmee leen je geld aan een stuk of tien eurolanden tegelijk. De grootste leners zijn de landen met de grootste schuld:
+
+| Land | Rating (ongeveer, eind 2026) | Wat betekent dat? |
+| --- | --- | --- |
+| Duitsland, Nederland | AAA | Hoogste betrouwbaarheid, laagste rente |
+| Frankrijk, Spanje | A-klasse | Goed, maar een iets hogere rente |
+| Italië | BBB-klasse | Nog investment grade, wel de hoogste rente van deze groep |
+
+Italië betaalt dus meer rente dan Duitsland, omdat beleggers meer risico zien. Zo werkt het altijd: **meer rente betekent meer risico**. Ratings veranderen, dus kijk in de factsheet van je fonds welke landen erin zitten en met welk gewicht.
+
+**Bedrijfsobligaties werken net zo.** Grote bedrijven zoals Shell, Unilever of ASML lenen ook geld via obligaties. Omdat een bedrijf failliet kan gaan en een stabiel land in de praktijk veel minder snel, betalen bedrijven meestal iets meer rente dan Duitsland. In een wereldwijd obligatiefonds zoals AGGH zitten duizenden van zulke leningen van overheden en bedrijven samen.
+
+**Wat 2022 deed met zo'n fonds:** een fonds met euro-staatsobligaties daalde dat jaar bijna 20%, omdat de rente in korte tijd van rond 0% naar 2 à 3% steeg. Daarna leverden diezelfde obligaties juist wél weer rente op. Wie bleef zitten, ontving vanaf dat moment veel meer rente dan in de jaren ervoor.
+
 ## Obligaties kopen: via een fonds
 
 Losse obligaties kopen kan, maar is voor beginners onhandig. Er is vaak een hoog minimumbedrag en je moet zelf spreiden. Daarom beleggen de meeste particulieren via een **obligatie-ETF** of **obligatiefonds**. Daarin zitten honderden obligaties tegelijk.
@@ -125,7 +141,7 @@ Een spaarrekening waarbij je je geld vastzet voor een bepaalde tijd, tegen een v
 
 ## Test jezelf
 
-Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
+Meerkeuzetest: 5 vragen. Kies telkens één antwoord.
 
 **1. Wat doe je eigenlijk als je een obligatie koopt?**
 
@@ -151,6 +167,12 @@ Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
 - b) Obligaties van alleen de Nederlandse staat
 - c) Obligaties zonder enig risico
 
+**5. Italië betaalt meer rente op zijn obligaties dan Duitsland. Wat zegt dat?**
+
+- a) Italië is een betere belegging
+- b) Beleggers zien bij Italië meer risico
+- c) Duitse obligaties zijn duurder in kosten
+
 <details>
 <summary>Antwoorden</summary>
 
@@ -158,6 +180,7 @@ Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
 2. **a) € 20.** 2% van € 1.000 is € 20 per jaar.
 3. **c) Die daalt.** Nieuwe obligaties geven dan meer rente. Jouw obligatie met lagere rente wordt minder aantrekkelijk en dus minder waard.
 4. **a) Obligaties met een rating van BBB of hoger.** Investment grade zijn obligaties met een rating van BBB of hoger: leners die als betrouwbaar gelden.
+5. **b) Beleggers zien bij Italië meer risico.** Een hogere rente is de vergoeding voor meer risico. Duitsland heeft een AAA-rating, Italië een lagere.
 
 </details>
 

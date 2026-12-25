@@ -1,6 +1,6 @@
 # Les 6.2: Toezicht en bescherming (AFM, DNB, beleggerscompensatiestelsel)
 
-**Leestijd:** ongeveer 12 minuten · **Video:** ongeveer 5 minuten
+**Leestijd:** ongeveer 15 minuten · **Video:** ongeveer 5 minuten
 
 ## In het kort
 
@@ -70,6 +70,19 @@ Dit vangnet is voor de uitzondering. Normaal gesproken krijg je je beleggingen g
 - Deze cursus geeft algemene uitleg, geen persoonlijk advies. Jij maakt je eigen keuzes.
 - **Finfluencers** die betaald worden om volgers naar een broker te sturen, kunnen volgens de AFM onder de regels voor bemiddeling vallen. De AFM let daar scherp op. Wees kritisch op een influencer die één broker of product aanprijst: krijgt diegene er geld voor?
 
+## Zo zien nepaanbiedingen eruit
+
+Oplichters worden steeds slimmer. Vier vormen die veel voorkomen:
+
+| Vorm | Hoe het eruitziet | Waaraan herken je het? |
+| --- | --- | --- |
+| Nepadvertentie met een bekend gezicht | Een "nieuwsartikel" of video waarin een bekende Nederlander zegt rijk te zijn geworden met een platform. Vaak nagemaakt met AI | Bekende mensen doen dit niet. Zoek het platform op in het AFM-register |
+| Gekloonde website | Een site die eruitziet als die van een echte broker of bank, met een net iets ander adres | Typ het adres zelf in of gebruik de officiële app. Log nooit in via een link uit een mail of sms |
+| Beleggingsgroep in WhatsApp of Telegram | Een "coach" deelt tips, anderen posten screenshots van winst. Na een tijdje moet je geld storten op een speciale app | De "leden" zijn vaak nep. Echte brokers werken niet via groepsapps |
+| Terughaalfraude | Na een eerdere oplichting belt iemand die je geld "terug kan halen", tegen een vergoeding vooraf | Echte instanties vragen nooit geld vooraf om geld terug te halen |
+
+Eén vuistregel vangt bijna alles: **stuur nooit geld naar een partij die je niet zelf in het AFM-register hebt opgezocht**, en installeer nooit een app op aanwijzing van iemand die je niet kent.
+
 ## Als er iets misgaat
 
 | Probleem | Wat doe je? |
@@ -125,7 +138,7 @@ Dat verschilt. Het kan weken tot maanden duren. In die tijd kun je meestal niet 
 
 ## Test jezelf
 
-Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
+Meerkeuzetest: 5 vragen. Kies telkens één antwoord.
 
 **1. Je broker gaat failliet. Wat gebeurt er met je ETF's?**
 
@@ -151,6 +164,12 @@ Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
 - b) Hoeveel leden de groep heeft
 - c) Of de beheerder een mooie auto heeft
 
+**5. Je ziet een video waarin een bekende Nederlander een beleggingsplatform aanraadt. Wat doe je?**
+
+- a) Meteen een account openen
+- b) Het platform zelf opzoeken in het AFM-register en de waarschuwingslijst
+- c) Geld storten, want het is een bekend persoon
+
 <details>
 <summary>Antwoorden</summary>
 
@@ -158,6 +177,7 @@ Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
 2. **c) Nee, koersverlies is altijd je eigen risico.** Het stelsel is er voor als een broker je beleggingen niet kan teruggeven, niet voor koersdalingen.
 3. **b) € 100.000.** Tot € 100.000 per persoon per bank. Dat geldt voor geld, niet voor beleggingen.
 4. **a) Het register en de waarschuwingslijst van de AFM.** Vaste winst bij beleggen bestaat niet. Dit is vrijwel zeker oplichting.
+5. **b) Het platform zelf opzoeken in het AFM-register en de waarschuwingslijst.** Zulke video's zijn vaak nep en met AI gemaakt. Check altijd het register en de waarschuwingslijst van de AFM.
 
 </details>
 

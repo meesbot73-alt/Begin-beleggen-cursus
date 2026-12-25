@@ -1,6 +1,6 @@
 # Les 3.4: Risico, rendement en spreiding
 
-**Leestijd:** ongeveer 14 minuten · **Video:** ongeveer 5 minuten
+**Leestijd:** ongeveer 22 minuten · **Video:** ongeveer 5 minuten
 
 ## In het kort
 
@@ -37,6 +37,38 @@ Dit is misschien het belangrijkste inzicht van deze les:
 | Krijg je er extra rendement voor? | Nee | Ja, dat is de beloning voor beleggen in aandelen |
 
 Daarom zeggen beleggers: **spreiden is de enige gratis lunch.** Je verkleint het bedrijfsrisico, zonder dat je verwachte rendement omlaaggaat.
+
+### Bedrijfsrisico in het echt: vier Nederlandse voorbeelden
+
+Bedrijfsrisico klinkt theoretisch, tot je het in de koers ziet. Vier bekende voorbeelden van de Amsterdamse beurs:
+
+| Bedrijf | Wat gebeurde er? | Gevolg voor de koers of het dividend |
+| --- | --- | --- |
+| Adyen (betalingen) | In augustus 2023 viel de groei bij de halfjaarcijfers tegen | Koers ongeveer 39% lager **op één dag** |
+| Philips (gezondheidstechnologie) | In 2021 moest Philips miljoenen slaapapneu-apparaten terughalen | Koers in ruim een jaar ongeveer driekwart lager |
+| Shell (olie en gas) | In 2020 stortte de olieprijs in door corona | Dividend met twee derde verlaagd, voor het eerst sinds de Tweede Wereldoorlog |
+| Imtech (technische diensten) | Fraude en schulden, faillissement in 2015 | Aandeelhouders verloren vrijwel alles |
+
+Wie alleen Adyen of Philips had, zag een groot deel van zijn geld verdampen. Wie een wereld-ETF had, merkte er vrijwel niets van: elk van deze bedrijven was hooguit een fractie van een procent van het fonds. Dat is spreiding in de praktijk.
+
+Let op: dit zegt niets over hoe deze bedrijven het nu doen. Sommige herstelden later, andere niet. Het punt is dat je zulke klappen vooraf niet ziet aankomen.
+
+### Marktrisico in het echt: grote dalingen en hoe lang herstel duurde
+
+Marktrisico kun je niet wegspreiden. Wat helpt: weten hoe zulke dalingen eerder verliepen. Afgeronde cijfers voor wereldwijde aandelen, in euro's en inclusief dividend:
+
+| Crisis | Daling van top tot dal (ongeveer) | Hoe lang tot de oude top weer was bereikt? |
+| --- | --- | --- |
+| Internetbubbel (2000 tot 2003) | ongeveer −50% | Ruim tien jaar |
+| Kredietcrisis (2007 tot 2009) | ongeveer −50% | Ongeveer vier tot vijf jaar |
+| Corona (februari tot maart 2020) | ongeveer −30%, binnen een maand | Ongeveer een half jaar |
+| Rente en inflatie (2022) | ongeveer −15% | Ongeveer een jaar |
+
+Drie lessen hieruit:
+
+1. **Een daling van een derde tot de helft gebeurt een paar keer in een beleggersleven.** Reken erop, dan schrik je er minder van.
+2. **Herstel kan snel gaan, maar ook heel lang duren.** De internetbubbel laat zien waarom je beleggingshorizon minstens tien jaar moet zijn (module 2).
+3. **Wie bleef inleggen, kocht goedkoop.** Wie tijdens de kredietcrisis elke maand een vast bedrag bleef beleggen, kocht veel stukjes tegen lage koersen en was veel sneller terug op winst dan iemand die alles op de top had ingelegd. Daarover meer in les 4.4.
 
 ## Vijf manieren om te spreiden
 
@@ -95,6 +127,14 @@ Check bij elk fonds wat erin zit (les 3.3). Overlap kun je zien op ETF-vergelijk
 
 Dat laatste risico is voor de meeste beginners het grootst. Je kunt perfect spreiden en toch geld verliezen door op het verkeerde moment te verkopen.
 
+### Valutarisico met een voorbeeld: 2025
+
+In een wereld-ETF zit ongeveer 70% Amerikaanse bedrijven. Hun waarde wordt in dollars bepaald. Daalt de dollar ten opzichte van de euro, dan is dat deel in euro's minder waard, ook als de koersen in dollars gelijk blijven.
+
+Dat gebeurde in 2025. De 500 grootste Amerikaanse bedrijven stegen dat jaar in dollars met ongeveer 16 tot 18%. Maar de dollar werd ruim 10% minder waard ten opzichte van de euro. Voor een belegger in euro's bleef er maar een paar procent rendement over.
+
+Andersom kan ook: in jaren waarin de dollar sterker wordt, krijg je er in euro's een extra zetje bij. Over lange periodes middelt dit vaak grotendeels uit. Bij aandelen accepteren de meeste beleggers het daarom. Bij obligaties, die juist rust moeten geven, kiezen veel beleggers voor een fonds dat het valutarisico afdekt (*EUR Hedged*).
+
 ## Sams spreiding
 
 Sam zet het op een rij:
@@ -115,6 +155,9 @@ Met twee fondsen en een maandelijkse inleg heeft Sam dus alle vijf de vormen van
 - **Alleen beleggen in wat je kent.** Je eigen land of je favoriete merken is te smal.
 - **Spreiding loslaten na een goed jaar van één sector.** "Tech gaat toch altijd omhoog" is wat mensen in 1999 ook dachten.
 - **Vergeten dat jij zelf het grootste risico bent.**
+- **Denken dat een bekend Nederlands bedrijf veilig is.** Adyen, Philips en Shell lieten zien dat ook grote namen hard kunnen vallen.
+- **Bij een daling stoppen met inleggen.** Juist dan koop je goedkoop.
+- **Schrikken van valutaschommelingen in één jaar.** Kijk naar je horizon, niet naar één jaar.
 
 ## Veelgestelde vragen
 
@@ -126,6 +169,12 @@ Over bedrijven, sectoren en landen wel, als het een brede wereld-ETF is. Over so
 
 **Kan ik het marktrisico helemaal vermijden?**
 Alleen door niet in aandelen te beleggen. Je kunt het wel kleiner maken met obligaties en sparen, en uitzitten door een lange horizon te nemen.
+
+**Moet ik mijn wereld-ETF afdekken tegen de dollar?**
+Voor aandelen doen de meeste lange-termijnbeleggers dat niet: afdekken kost geld en over lange periodes middelt de valuta vaak uit. Voor obligaties is afdekken wel gebruikelijk.
+
+**Hoe weet ik of er een crisis aankomt?**
+Dat weet niemand, ook professionals niet. Daarom spreid je, houd je een buffer aan en maak je vooraf een plan voor als de beurs daalt (module 5).
 
 ## Begrippen uit deze les
 
@@ -141,7 +190,7 @@ Alleen door niet in aandelen te beleggen. Je kunt het wel kleiner maken met obli
 
 ## Test jezelf
 
-Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
+Meerkeuzetest: 6 vragen. Kies telkens één antwoord.
 
 **1. Welk risico kun je wegspreiden?**
 
@@ -167,6 +216,18 @@ Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
 - b) Hoeveel dividend een aandeel uitkeert
 - c) De kosten van een fonds
 
+**5. Adyen daalde in augustus 2023 op één dag ongeveer 39%. Welk soort risico is dat?**
+
+- a) Marktrisico
+- b) Bedrijfsrisico
+- c) Valutarisico
+
+**6. De Amerikaanse beurs stijgt in dollars 16%, maar de dollar daalt 12% ten opzichte van de euro. Wat merk je als belegger in euro's?**
+
+- a) Je rendement is veel lager dan 16%
+- b) Je rendement is hoger dan 16%
+- c) Je merkt niets van de dollar
+
 <details>
 <summary>Antwoorden</summary>
 
@@ -174,6 +235,8 @@ Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
 2. **a) Omdat de MSCI World grotendeels dezelfde Amerikaanse bedrijven bevat.** De MSCI World bestaat voor ongeveer 70% uit Amerikaanse bedrijven, grotendeels dezelfde als in de S&P 500. Dat heet schijnspreiding.
 3. **c) Omdat je bij een lage koers meer stukjes koopt voor hetzelfde bedrag.** Met een vast bedrag koop je vanzelf meer als het goedkoop is en minder als het duur is.
 4. **a) Hoe sterk de waarde van een belegging schommelt.** Volatiliteit zegt hoe hard een belegging op en neer gaat. Hoe hoger, hoe groter de schommelingen.
+5. **b) Bedrijfsrisico.** Het ging om één bedrijf, dus bedrijfsrisico. Dat kun je verkleinen door te spreiden over veel bedrijven.
+6. **a) Je rendement is veel lager dan 16%.** Je beleggingen zijn in dollars meer waard, maar elke dollar is minder euro's waard. Je rendement in euro's is daardoor veel lager.
 
 </details>
 

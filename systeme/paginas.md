@@ -61,6 +61,9 @@ Beleggen Begint Hier
 
 **Kop:** Van spaarrekening naar je eerste belegging. Stap voor stap.
 
+> **Nieuwe kop (gekozen door Mees, 24-12-2026), live sinds 25-12-2026 op verzoek van Mees:** De complete basis van beleggen. Van spaarrekening tot je eigen ETF's en aandelen.
+> **Nieuwe tekst eronder:** In 6 modules en 21 uitgebreide lessen leer je waarom beleggen slim is, hoe je zelf een ETF kiest en een bedrijf onderzoekt, hoe je je eerste aankoop doet en hoe je een plan volhoudt. Met echte voorbeelden van bedrijven zoals ASML, Unilever en Shell.
+
 **Tekst:** In 6 modules leer je waarom beleggen slim is, hoeveel jij kunt missen, welke broker bij je past en hoe je je eerste aankoop doet. Zonder jargon, met een plan dat je volhoudt.
 
 **Knoppen:** Start de cursus · Probeer module 1 gratis (→ /start)
@@ -71,7 +74,7 @@ Beleggen Begint Hier
 
 **Drie blokken:**
 - **€ 0** · Geen voorkennis nodig. We beginnen bij de vraag: waarom zou je überhaupt beleggen?
-- **€ 25** · Per maand is genoeg. Je leert beleggen met kleine bedragen, zonder dat kosten alles opeten.
+- **€ 50 tot € 100** · Per maand kan al. Je hoeft niet met veel te beginnen: kies een bedrag waar jij je goed bij voelt, zonder dat kosten alles opeten. *(aangepast op verzoek van Mees, live 25-12-2026; was € 25)*
 - **1 plan** · Dat je echt volhoudt. Met regels voor als de beurs daalt, zodat je niet in paniek verkoopt.
 
 **Wat je leert: zes modules, van waarom naar je eerste aankoop**
@@ -94,7 +97,7 @@ Beleggen Begint Hier
 **Veelgestelde vragen**
 - *Moet ik al iets van beleggen weten?* Nee. De cursus begint bij nul en legt elk begrip uit.
 - *Krijg ik advies over wat ik moet kopen?* Nee. Je leert hoe je zelf kiest, met checklists en voorbeelden. Zo maak je je eigen keuze.
-- *Hoeveel geld heb ik nodig?* Je kunt beginnen met een paar tientjes per maand. In module 2 reken je uit wat bij jou past.
+- *Hoeveel geld heb ik nodig?* Je hoeft niet met veel te beginnen. Met € 50 tot € 100 per maand kun je al prima starten, met een bedrag waar jij je goed bij voelt. In module 2 reken je uit wat bij jou past. *(live 25-12-2026)*
 - *Hoe lang heb ik toegang?* 6 maanden vanaf je aankoop. Genoeg tijd om alle lessen rustig te volgen en je plan op te zetten.
 
 **Voettekst:** Beleggen Begint Hier geeft algemene uitleg en geen persoonlijk financieel advies. Beleggen brengt risico's met zich mee: je kunt (een deel van) je inleg verliezen. Rendementen uit het verleden bieden geen garantie voor de toekomst.

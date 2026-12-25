@@ -1,6 +1,6 @@
 # Les 6.1: Box 3: hoe wordt vermogen belast?
 
-**Leestijd:** ongeveer 15 minuten · **Video:** ongeveer 6 minuten
+**Leestijd:** ongeveer 18 minuten · **Video:** ongeveer 6 minuten
 
 > **Stand van zaken: oktober 2026.** De bedragen in deze les gelden voor belastingjaar 2026. Ze veranderen elk jaar. Check de actuele cijfers op belastingdienst.nl.
 
@@ -107,6 +107,25 @@ Krijg je dividend van een Nederlands bedrijf, dan is er 15% dividendbelasting in
 
 Bij ETF's uit Ierland wordt geen Nederlandse dividendbelasting ingehouden. Dan is er niets te verrekenen.
 
+### Dividend uit het buitenland: per land verschillend
+
+Heb je losse aandelen, dan hangt de belasting op dividend af van het land waar het bedrijf gevestigd is. Een paar voorbeelden (algemene regels, eind 2026):
+
+| Bedrijf | Land | Ingehouden op dividend | Wat kun je ermee? |
+| --- | --- | --- | --- |
+| ASML | Nederland | 15% dividendbelasting | Volledig verrekenen in je aangifte |
+| Shell, Unilever | Verenigd Koninkrijk | Niets | Er is niets te verrekenen |
+| Apple, Coca-Cola | Verenigde Staten | 15% (met W-8BEN, anders 30%) | Opgeven als buitenlandse bronbelasting; aftrekbaar tot maximaal de box 3-belasting die je betaalt |
+| Nestlé | Zwitserland | 35% | 15% kun je opgeven zoals bij Amerika. De rest (20%) moet je zelf terugvragen bij de Zwitserse belastingdienst, met een formulier |
+
+Belangrijk om te weten:
+
+- **Nederlandse dividendbelasting** krijg je altijd terug of verrekend, ook als je onder de vrijstelling van box 3 blijft.
+- **Buitenlandse bronbelasting** kun je alleen verrekenen met de Nederlandse belasting die je in box 3 betaalt. Betaal je geen box 3-belasting (omdat je onder de vrijstelling zit), dan is die buitenlandse belasting in de praktijk weg.
+- **Bij ETF's** regelt het fonds dit binnen het fonds. Je hoeft er in je aangifte niets mee (les 3.5).
+
+Het jaaroverzicht van je broker laat per land zien hoeveel er is ingehouden. Dat is wat je nodig hebt voor je aangifte. Regels kunnen veranderen, zeker met de nieuwe box 3 vanaf 2028: check de uitleg van de Belastingdienst.
+
 ## Je aangifte invullen
 
 Elk voorjaar doe je aangifte over het vorige jaar. Zo pak je het aan:
@@ -153,7 +172,7 @@ Er zijn regels tegen schuiven met geld rond de peildatum. Doe het niet alleen vo
 
 ## Test jezelf
 
-Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
+Meerkeuzetest: 5 vragen. Kies telkens één antwoord.
 
 **1. Waarover betaal je in box 3 belasting?**
 
@@ -179,6 +198,12 @@ Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
 - b) Dat je beleggingen waarschijnlijk niet vooraf zijn ingevuld
 - c) Dat je in Duitsland aangifte doet
 
+**5. Je hebt aandelen Shell en krijgt dividend. Hoeveel dividendbelasting wordt er ingehouden?**
+
+- a) 15%
+- b) 35%
+- c) Niets
+
 <details>
 <summary>Antwoorden</summary>
 
@@ -186,6 +211,7 @@ Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
 2. **a) Nee, je zit onder het heffingsvrij vermogen.** Het heffingsvrij vermogen is in 2026 € 59.357 per persoon. Je moet het wel opgeven in je aangifte.
 3. **c) € 432.** € 20.000 × 6% forfaitair rendement × 36% = € 432.
 4. **b) Dat je beleggingen waarschijnlijk niet vooraf zijn ingevuld.** Buitenlandse brokers geven je gegevens meestal niet door. Je vult de waarde op 1 januari zelf in.
+5. **c) Niets.** Shell is gevestigd in het Verenigd Koninkrijk. Dat land houdt geen belasting in op dividend.
 
 </details>
 

@@ -1,6 +1,6 @@
 # Les 5.2: Emoties en veelgemaakte beginnersfouten
 
-**Leestijd:** ongeveer 15 minuten · **Video:** ongeveer 6 minuten
+**Leestijd:** ongeveer 20 minuten · **Video:** ongeveer 6 minuten
 
 ## In het kort
 
@@ -88,6 +88,24 @@ Twee lessen hieruit:
 | Wachten op het perfecte moment | Overmoed, ankeren | Beleggingsplan op een vaste dag (onderdeel 5) |
 | Niet weten wat je koopt | FOMO, kuddegedrag | 48-uursregel, alleen fondsen die je kent (onderdeel 6) |
 
+## Hypes en tips herkennen
+
+Op social media zie je elke week een nieuw "must-have" aandeel. Soms gaat het echt omhoog, en dat maakt het verleidelijk. Twee voorbeelden van hoe dat kan lopen:
+
+- **GameStop (2021).** Een Amerikaanse winkelketen in games, met tegenvallende cijfers. Via een groep op een online forum gingen duizenden beleggers het aandeel tegelijk kopen. In januari 2021 steeg de koers binnen een paar weken van rond de $ 20 naar even boven de $ 400. Een paar dagen later was een groot deel daarvan weer weg. Wie laat instapte, omdat iedereen erover praatte, verloor flink.
+- **Thema's die "iedereen" heeft.** Schone energie in 2020, cannabisaandelen in 2018, en meer recent veel kleine AI-bedrijven. Het thema kan kloppen, maar als de koers al verdubbeld is, zit de goede afloop vaak al in de prijs (les 3.3).
+
+### Een tip toetsen in vier vragen
+
+Zie je een tip voorbijkomen, stel jezelf dan deze vragen voordat je iets doet:
+
+1. **Wie zegt het, en wat heeft die persoon eraan?** Heeft de afzender het aandeel zelf, of krijgt hij betaald voor de post? Finfluencers moeten dat volgens de AFM melden, maar dat gebeurt niet altijd.
+2. **Kan ik de 7 stappen invullen?** Pak het werkblad uit les 3.1. Lukt dat niet, dan weet je niet wat je koopt.
+3. **Waarom zou ik dit eerder weten dan de markt?** Als iets op TikTok of Instagram staat, weten miljoenen anderen het ook.
+4. **Past het in mijn speelpot en mijn regels?** Zo niet, dan niet doen.
+
+Is het antwoord op een van deze vragen onduidelijk? Zet het bedrijf dan op je volglijst en kijk over een paar maanden nog eens. Een goed bedrijf is dan nog steeds een goed bedrijf.
+
 ## Pas op voor oplichting
 
 Emoties maken je ook kwetsbaar voor oplichters. Signalen:
@@ -121,6 +139,7 @@ Let op: zo liep het in dit voorbeeld. Een herstel kan ook veel langer duren. Daa
 - **Elke dag naar je portefeuille kijken.** Dat vergroot de kans dat je handelt op emotie.
 - **Advies zoeken bij mensen die in paniek zijn.** Paniek is besmettelijk.
 - **Je beleggingsplan stopzetten om "even af te wachten".**
+- **Een aandeel kopen omdat het 'trending' is.** Als iedereen erover praat, is de stijging vaak al geweest.
 
 ## Veelgestelde vragen
 
@@ -146,7 +165,7 @@ Je hoeft niet alles te negeren. Maar beursnieuws gaat over vandaag, en jij beleg
 
 ## Test jezelf
 
-Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
+Meerkeuzetest: 5 vragen. Kies telkens één antwoord.
 
 **1. Je wilt pas verkopen als je weer op je aankoopkoers staat. Welke denkfout is dat?**
 
@@ -172,6 +191,12 @@ Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
 - b) Je eigen hoofd: emoties en denkfouten
 - c) De broker
 
+**5. Je ziet op social media een aandeel dat 'zeker gaat verdubbelen'. Wat doe je eerst?**
+
+- a) Snel kopen voordat het te laat is
+- b) Checken wie het zegt en het werkblad uit les 3.1 invullen
+- c) Al je geld erin, want het is zeker
+
 <details>
 <summary>Antwoorden</summary>
 
@@ -179,6 +204,7 @@ Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
 2. **c) Omdat veel rendement op weinig dagen wordt gemaakt, vaak vlak na de slechtste.** Wie in paniek verkoopt, mist vaak juist de sterke herstel-dagen.
 3. **a) Niets, het is vrijwel zeker oplichting.** Zulke rendementen bestaan niet. Check eventueel de waarschuwingslijst van de AFM.
 4. **b) Je eigen hoofd: emoties en denkfouten.** De meeste fouten maken we zelf, door paniek, hebzucht of kuddegedrag. Een plan helpt daartegen.
+5. **b) Checken wie het zegt en het werkblad uit les 3.1 invullen.** Zeker bestaat niet. Toets de tip: wie zegt het, wat heeft die persoon eraan, en begrijp je het bedrijf zelf?
 
 </details>
 

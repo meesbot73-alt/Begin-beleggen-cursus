@@ -1,6 +1,6 @@
 # Les 5.1: Je persoonlijke beleggingsplan opstellen
 
-**Leestijd:** ongeveer 14 minuten · **Video:** ongeveer 5 minuten
+**Leestijd:** ongeveer 20 minuten · **Video:** ongeveer 5 minuten
 
 ## In het kort
 
@@ -64,7 +64,32 @@ Wil je toch graag losse aandelen kopen, bijvoorbeeld om te leren analyseren? Dat
 - Gebruik daar **geen geld voor je doelen** voor.
 - Zie het als leergeld: als het misgaat, raakt het je plan niet.
 
-Zo kun je nieuwsgierig zijn zonder dat het je hele vermogen raakt. Beleggen Begint Hier bespreekt op YouTube soms bedrijven als voorbeeld van hoe je een aandeel analyseert. Dat is uitleg, geen advies om dat aandeel te kopen.
+Zo kun je nieuwsgierig zijn zonder dat het je hele vermogen raakt.
+
+### Spelregels voor je speelpot
+
+Een speelpot zonder regels wordt snel een gokpot. Deze regels kun je overnemen in je plan:
+
+| Regel | Waarom |
+| --- | --- |
+| Speelpot maximaal 5 tot 10% van je beleggingen | Gaat het mis, dan raakt het je plan nauwelijks |
+| Per bedrijf maximaal een kwart van je speelpot | Eén tegenvaller (denk aan Adyen of Philips in les 3.4) neemt niet alles mee |
+| Liefst 5 of meer bedrijven, uit verschillende sectoren | Een chipbedrijf, een bank en een supermarktketen reageren anders op nieuws |
+| Alleen kopen na het werkblad Aandeel onderzoeken (les 3.1) | Je weet wat je koopt en waarom |
+| Vooraf opschrijven wanneer je verkoopt | Je verkoopt om de juiste reden, niet uit paniek |
+| Speelpot niet aanvullen uit je kern na een verlies | Anders groeit je speelpot ongemerkt uit tot je hoofdzaak |
+
+**Voorbeeld:** Sam heeft na twee jaar € 8.000 belegd. 10% is € 800. Sam spreidt dat over vijf bedrijven van elk ongeveer € 160: een Nederlandse chipmachinemaker, een Amerikaans softwarebedrijf, een Europese verzekeraar, een supermarktconcern en een Japanse autofabrikant. Valt één bedrijf de helft terug, dan kost dat Sam € 80, 1% van het totaal.
+
+### Je beleggingsdagboek
+
+Professionele beleggers schrijven op waarom ze iets kopen. Dat helpt je later eerlijk terug te kijken: had je gelijk, of had je geluk? Een simpel dagboek kan in een notitie-app of spreadsheet:
+
+| Datum | Wat | Waarom gekocht (kort) | Wat moet er gebeuren? | Wanneer klopt het niet meer? | Na een jaar: wat gebeurde er? |
+| --- | --- | --- | --- | --- | --- |
+| 3-3-2027 | Supermarktconcern, € 160 | Stabiele omzet, weinig schuld, redelijke K/W | Omzet blijft 3 tot 5% groeien | Twee jaar dalende marge | ... |
+
+De kolommen komen rechtstreeks uit de drie zinnen van je werkblad in les 3.1. Kijk er één keer per jaar naar, tijdens je jaarlijkse check (les 5.3). Verkoop alleen als je eigen "wanneer klopt het niet meer" is gebeurd, niet omdat de koers even daalt. Beleggen Begint Hier bespreekt op YouTube soms bedrijven als voorbeeld van hoe je een aandeel analyseert. Dat is uitleg, geen advies om dat aandeel te kopen.
 
 ## Sams plan
 
@@ -88,6 +113,8 @@ Sam print het plan, zet er een handtekening onder en bewaart het op een plek waa
 - **Te veel of te vage regels.** Vijf concrete regels zijn beter dan twintig vage.
 - **Het plan nooit meer bekijken.** Je leven verandert, je plan ook.
 - **Je plan aanpassen tijdens een daling.** Aanpassen doe je bij de jaarlijkse check, op een rustig moment.
+- **Je speelpot laten groeien na een paar winsten.** Houd je aan het maximum en zet winst eventueel terug naar je kern.
+- **Geen dagboek bijhouden.** Dan weet je later niet meer waarom je iets kocht, en verkoop je op gevoel.
 
 ## Veelgestelde vragen
 
@@ -111,7 +138,7 @@ Alleen na de 48-uursregel en als je het daarna nog steeds een goed idee vindt. E
 
 ## Test jezelf
 
-Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
+Meerkeuzetest: 5 vragen. Kies telkens één antwoord.
 
 **1. Wat staat er in een beleggingsplan?**
 
@@ -137,6 +164,12 @@ Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
 - b) Omdat het verplicht is
 - c) Zodat je meer rendement haalt
 
+**5. Je speelpot is € 1.000. Wat is volgens de spelregels het maximum per bedrijf?**
+
+- a) € 1.000
+- b) € 250
+- c) € 50
+
 <details>
 <summary>Antwoorden</summary>
 
@@ -144,6 +177,7 @@ Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
 2. **a) Zodat je in een onrustig moment kunt doen wat je al besloot.** In paniek denk je niet helder. Met een plan hoef je dan niet na te denken, alleen te doen wat er staat.
 3. **c) Ik verkoop maximaal één keer per jaar, alleen bij herbalanceren.** Een goede regel kun je controleren. Dan weet je precies wanneer je je eraan houdt.
 4. **a) Zodat een experiment dat misgaat je doelen niet raakt.** Wil je experimenteren, houd dat dan klein en apart van het geld voor je doelen.
+5. **b) € 250.** De regel is maximaal een kwart van je speelpot per bedrijf: € 250.
 
 </details>
 
