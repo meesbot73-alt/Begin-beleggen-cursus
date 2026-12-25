@@ -97,7 +97,7 @@ Beleggen Begint Hier
 **Veelgestelde vragen**
 - *Moet ik al iets van beleggen weten?* Nee. De cursus begint bij nul en legt elk begrip uit.
 - *Krijg ik advies over wat ik moet kopen?* Nee. Je leert hoe je zelf kiest, met checklists en voorbeelden. Zo maak je je eigen keuze.
-- *Hoeveel geld heb ik nodig?* Je kunt beginnen met een paar tientjes per maand. In module 2 reken je uit wat bij jou past.
+- *Hoeveel geld heb ik nodig?* Je hoeft niet met veel te beginnen. Met € 50 tot € 100 per maand kun je al prima starten, met een bedrag waar jij je goed bij voelt. In module 2 reken je uit wat bij jou past. *(live 25-12-2026)*
 - *Hoe lang heb ik toegang?* 6 maanden vanaf je aankoop. Genoeg tijd om alle lessen rustig te volgen en je plan op te zetten.
 
 **Voettekst:** Beleggen Begint Hier geeft algemene uitleg en geen persoonlijk financieel advies. Beleggen brengt risico's met zich mee: je kunt (een deel van) je inleg verliezen. Rendementen uit het verleden bieden geen garantie voor de toekomst.
