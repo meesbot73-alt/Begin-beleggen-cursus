@@ -4,9 +4,9 @@ Je belegt nu. Het moeilijkste komt nog: het jarenlang volhouden, ook als de beur
 
 | Les | Onderwerp | Tijd |
 | --- | --- | --- |
-| [5.1](les-5-1-beleggingsplan.md) | Je persoonlijke beleggingsplan opstellen | 14 min + video 5 min |
-| [5.2](les-5-2-emoties-en-fouten.md) | Emoties en veelgemaakte beginnersfouten | 15 min + video 6 min |
-| [5.3](les-5-3-herbalanceren-en-bijhouden.md) | Herbalanceren en je portefeuille bijhouden | 13 min + video 5 min |
+| [5.1](les-5-1-beleggingsplan.md) | Je persoonlijke beleggingsplan opstellen | 20 min + video 5 min |
+| [5.2](les-5-2-emoties-en-fouten.md) | Emoties en veelgemaakte beginnersfouten | 20 min + video 6 min |
+| [5.3](les-5-3-herbalanceren-en-bijhouden.md) | Herbalanceren en je portefeuille bijhouden | 19 min + video 5 min |
 
 Extra: het [sjabloon voor je beleggingsplan](sjabloon-beleggingsplan.md), om in te vullen en te bewaren.
 

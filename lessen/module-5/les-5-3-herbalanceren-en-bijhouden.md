@@ -1,6 +1,6 @@
 # Les 5.3: Herbalanceren en je portefeuille bijhouden
 
-**Leestijd:** ongeveer 13 minuten · **Video:** ongeveer 5 minuten
+**Leestijd:** ongeveer 19 minuten · **Video:** ongeveer 5 minuten
 
 ## In het kort
 
@@ -97,6 +97,37 @@ Houd een eenvoudig overzicht bij in een spreadsheet of notitie-app. Eén regel p
 
 De kolom "totaal ingelegd" helpt je om te zien wat je zelf hebt ingelegd en wat rendement is. Zo zie je de sneeuwbal uit les 1.3 groeien.
 
+## Dividend: herbeleggen of opnemen?
+
+Heb je een uitkerend fonds (Dist) of losse aandelen, dan komt er een paar keer per jaar dividend op je rekening. Voorbeelden van hoe vaak bedrijven uitkeren:
+
+| Bedrijf | Hoe vaak dividend? |
+| --- | --- |
+| ASML | Elk kwartaal |
+| Unilever | Elk kwartaal |
+| Shell | Elk kwartaal |
+| Nestlé | Eén keer per jaar |
+| Uitkerende wereld-ETF (zoals VWRL) | Meestal elk kwartaal |
+
+Wat doe je ermee?
+
+- **Herbeleggen** (opbouwfase): stop het dividend terug in je beleggingen, bij voorkeur in het deel dat achterloopt op je verdeling. Zo helpt het dividend ook bij herbalanceren. Sommige brokers kunnen dit automatisch.
+- **Opnemen** (later, als je van je vermogen wilt leven): laat het dividend naar je bankrekening gaan.
+
+Let op: dividend blijft op je beleggingsrekening staan als je niets doet. Kleine bedragen zijn vaak te klein voor een losse aankoop met kosten. Tel het dan op bij je volgende maandinleg. Wil je er niet naar omkijken, dan is een accumulerend fonds (Acc) handiger: daar wordt het dividend binnen het fonds herbelegd.
+
+### Je cijfers bijhouden met je broker
+
+Je hoeft niet alles zelf uit te rekenen. In de app van je broker vind je meestal:
+
+- de **waarde** van elke belegging en je totaal;
+- je **ongerealiseerde winst of verlies** per positie (les 4.3);
+- een **overzicht van ontvangen dividend**;
+- het **jaaroverzicht** met de waarde op 1 januari, nodig voor je aangifte (module 6);
+- het **kostenoverzicht** per jaar (les 3.5).
+
+Neem één keer per kwartaal de totalen over in je eigen overzicht hieronder. Zo houd je grip, ook als je later van broker wisselt.
+
 ## De jaarlijkse check
 
 Kies een vast moment, bijvoorbeeld in januari, als je ook je jaaroverzicht voor de belasting krijgt (module 6). Loop deze lijst af:
@@ -155,7 +186,7 @@ Doe dat bij de jaarlijkse check, na het opnieuw doen van de test. Niet tijdens o
 
 ## Test jezelf
 
-Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
+Meerkeuzetest: 5 vragen. Kies telkens één antwoord.
 
 **1. Wat betekent herbalanceren?**
 
@@ -181,6 +212,12 @@ Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
 - b) € 2.000
 - c) € 6.000
 
+**5. Je hebt € 12 dividend ontvangen. Je broker rekent € 1 per aankoop. Wat is meestal het handigst?**
+
+- a) Direct een losse aankoop van € 12 doen
+- b) Het optellen bij je volgende maandinleg
+- c) Het laten staan en vergeten
+
 <details>
 <summary>Antwoorden</summary>
 
@@ -188,6 +225,7 @@ Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
 2. **a) Herbalanceren, want je zit meer dan 5 procentpunt boven je doel.** Bij meer dan 5 procentpunt afwijking zet je de verdeling recht, met nieuwe inleg of door een deel te verkopen.
 3. **c) Omdat je dan geen verkoopkosten betaalt.** Je stuurt je nieuwe inleg naar het deel dat achterloopt. Dan hoef je niets te verkopen.
 4. **b) € 2.000.** 60% van € 20.000 is € 12.000. Er moet € 2.000 van aandelen naar obligaties.
+5. **b) Het optellen bij je volgende maandinleg.** Een losse aankoop van € 12 kost relatief veel. Tel het bij je volgende inleg op, bij voorkeur in het deel dat achterloopt.
 
 </details>
 

@@ -4,7 +4,7 @@ Je belegt, je hebt een plan en je weet hoe je het volhoudt. Nog twee dingen: hoe
 
 | Les | Onderwerp | Tijd |
 | --- | --- | --- |
-| [6.1](les-6-1-box-3.md) | Box 3: hoe wordt vermogen belast? | 15 min + video 6 min |
-| [6.2](les-6-2-toezicht-en-bescherming.md) | Toezicht en bescherming (AFM, DNB, beleggerscompensatiestelsel) | 12 min + video 5 min |
+| [6.1](les-6-1-box-3.md) | Box 3: hoe wordt vermogen belast? | 18 min + video 6 min |
+| [6.2](les-6-2-toezicht-en-bescherming.md) | Toezicht en bescherming (AFM, DNB, beleggerscompensatiestelsel) | 15 min + video 5 min |
 
 > **Stand van zaken: oktober 2026.** Belastingregels veranderen elk jaar, en er komt mogelijk een nieuw box 3-systeem. Check altijd de actuele bedragen op belastingdienst.nl. Deze module is uitleg en geen belastingadvies.

@@ -1,6 +1,6 @@
 # Les 4.3: Je eerste aankoop stap voor stap
 
-**Leestijd:** ongeveer 14 minuten · **Video:** ongeveer 6 minuten
+**Leestijd:** ongeveer 28 minuten · **Video:** ongeveer 6 minuten
 
 ## In het kort
 
@@ -50,10 +50,27 @@ Je vertelt de broker hoe hij moet kopen. De twee belangrijkste ordertypes:
 
 De ETF heeft op dit moment een biedprijs van € 32,38 en een laatprijs van € 32,42. Je zet een limietorder op **€ 32,45**. Je koopt dan voor maximaal € 32,45 per stuk, en waarschijnlijk voor € 32,42.
 
-Andere ordertypes die je tegenkomt:
+### Alle ordertypes op een rij
 
-- **Stoplossorder:** verkoopt automatisch als de koers onder een bepaald bedrag zakt. Voor een langetermijnbelegger met een brede ETF meestal niet nodig, en bij een plotselinge dip kun je ongelukkig verkopen.
-- **Geldigheid** (dag of tot annulering): hoe lang je limietorder blijft staan als hij niet direct wordt uitgevoerd.
+In de app van je broker zie je vaak meer keuzes. Dit betekenen ze:
+
+| Ordertype | Wat gebeurt er? | Wanneer gebruik je het? |
+| --- | --- | --- |
+| Marketorder (bestens) | Direct kopen of verkopen tegen de beste prijs van dat moment | Bij grote, veel verhandelde fondsen of aandelen, tijdens de handelsuren |
+| Limietorder | Kopen tot een maximumprijs, of verkopen vanaf een minimumprijs | Standaard voor beginners, zeker bij kleinere aandelen |
+| Stoplossorder (stop-loss) | Wordt een marketorder zodra de koers onder jouw grens zakt | Om verlies te beperken bij een los aandeel. Nadeel: bij een plotselinge val verkoop je mogelijk veel lager dan je grens |
+| Stop-limietorder | Wordt een limietorder zodra de koers jouw grens raakt | Iets meer controle dan een stoploss, maar het risico is dat er niet verkocht wordt als de koers doorzakt |
+
+**Rekenvoorbeeld stoploss.** Je hebt een aandeel gekocht voor € 50 en zet een stoploss op € 42. Op een ochtend komt er slecht nieuws en opent het aandeel op € 36. Je order wordt een marketorder en je verkoopt rond € 36, niet op € 42. Met een stop-limietorder op € 42 met limiet € 40 was er niet verkocht: dan heb je het aandeel nog, maar ook het verlies.
+
+Voor een brede ETF die je jaren houdt, heb je stoplossorders meestal niet nodig. Een tijdelijke dip kan je dan juist uit de markt gooien, vlak voor het herstel.
+
+**Geldigheid.** Bij een limietorder kies je hoe lang hij blijft staan:
+
+- **Dagorder:** vervalt aan het eind van de handelsdag als hij niet is uitgevoerd.
+- **Tot annulering** (*Good Till Cancelled*): blijft staan tot hij wordt uitgevoerd of tot jij hem annuleert. Sommige brokers zetten er een maximum op, bijvoorbeeld een paar maanden. Vergeet zo'n order niet: hij kan weken later ineens worden uitgevoerd.
+
+**Openingsveiling.** Euronext begint elke dag om 9:00 met een veiling: alle orders die 's nachts zijn opgegeven, worden dan tegen één openingsprijs verwerkt. Geef je 's avonds een marketorder op, dan koop je tegen die openingsprijs, die flink kan afwijken van de slotkoers van gisteren. Nog een reden om een limietorder te gebruiken.
 
 ## Stap 4: Kies het aantal of het bedrag
 
@@ -78,6 +95,8 @@ In dit voorbeeld gebruiken we een fictief fonds. Hoe echte fondsen heten en welk
 
 Klopt het niet? Annuleren en opnieuw. Klopt het wel? Bevestigen.
 
+Tip: vul de eerste keren het **orderbriefje** in (bijlage bij deze module). Dan heb je alles al op papier voordat je de app opent.
+
 📷 *Schermvoorbeeld: orderoverzicht*
 
 ## Stap 6: Check of je order is uitgevoerd
@@ -89,6 +108,46 @@ Na een paar seconden tot minuten zie je de status:
 - **Geannuleerd:** bijvoorbeeld omdat je limiet aan het eind van de dag nog niet bereikt was.
 
 Je krijgt meestal ook een **orderbevestiging** of transactieoverzicht per e-mail of in de app. Bewaar die.
+
+## Een los aandeel kopen: wat is anders?
+
+Een los aandeel koop je met dezelfde zes stappen. Toch zijn er een paar verschillen. Drie voorbeelden van bekende bedrijven uit drie landen:
+
+| | ASML | Apple | Nestlé |
+| --- | --- | --- | --- |
+| Thuisbeurs | Euronext Amsterdam | Nasdaq (New York) | SIX (Zürich) |
+| Valuta op de thuisbeurs | Euro | Dollar | Zwitserse frank |
+| Handelsuren (Nederlandse tijd) | 9:00 tot 17:30 | ongeveer 15:30 tot 22:00 | 9:00 tot 17:30 |
+| Wisselkosten bij jouw broker? | Nee | Meestal wel | Meestal wel |
+| Bijzonderheid | Ook verhandeld in New York, in dollars. Kies de notering in Amsterdam | Bij sommige brokers ook via een Duitse handelsplaats in euro's te koop | Zwitserland houdt 35% belasting in op dividend. Een deel kun je terugvragen, maar dat is lastig |
+
+Wat leer je hieruit?
+
+1. **Kies de thuisbeurs of een notering in euro's.** Daar is de handel het grootst en de spread het kleinst. Een Nederlands of Europees aandeel koop je liefst in euro's.
+2. **Let op de handelsuren.** Een Amerikaans aandeel koop je pas vanaf 15:30 goed. Ervoor is er weinig handel en is de spread groot.
+3. **Check de belasting op dividend per land.** Voor Amerikaanse aandelen moet je W-8BEN-formulier in orde zijn (les 4.2). Voor sommige landen, zoals Zwitserland, gaat er meer verloren. Meer in les 6.1.
+4. **Fractioneel kopen bij dure aandelen.** Kost één aandeel ASML honderden euro's, dan kun je bij brokers zonder fracties pas instappen als je dat bedrag hebt. Bij brokers met fracties koop je bijvoorbeeld voor € 50 een stukje.
+5. **Kleine bedrijven: altijd een limietorder.** Bij een klein bedrijf kan de spread een paar procent zijn. Met een marketorder betaal je dan te veel.
+
+En vooral: koop een los aandeel pas als je het hebt onderzocht met het werkblad uit les 3.1, en alleen uit je speelpot (module 5).
+
+## Verkopen, stap voor stap
+
+Ooit wil je verkopen: omdat je doel bereikt is, omdat je gaat herbalanceren (les 5.3), of omdat het verhaal van een los aandeel niet meer klopt. Verkopen gaat bijna hetzelfde als kopen:
+
+1. **Open je portefeuille** en tik op het fonds of aandeel dat je wilt verkopen. Kies **Verkopen**.
+2. **Kies het ordertype.** Ook hier is een limietorder het veiligst. Zet de limiet net **onder** de biedprijs: dan verkoop je zeker niet voor veel minder, en wordt de order meestal direct uitgevoerd. Voorbeeld: biedprijs € 32,38, limiet € 32,35.
+3. **Kies het aantal.** Alles, of een deel. Bij fracties kun je ook een bedrag invullen.
+4. **Controleer het overzicht** en bevestig.
+5. **Check de uitvoering.** Na verkoop staat het geld op je beleggingsrekening. Meestal kun je het direct gebruiken om iets anders te kopen.
+6. **Geld naar je bankrekening?** Kies **Opnemen** of **Geld overboeken**. Omdat de beurs een verkoop eerst moet afhandelen (de *afwikkeling*), duurt het meestal één tot een paar werkdagen voordat je het op je bankrekening hebt.
+
+Goed om te weten:
+
+- **Verkopen kost ook transactiekosten en spread**, net als kopen.
+- **In Nederland betaal je geen belasting over de winst bij verkoop.** Je beleggingen vallen in box 3: je betaalt belasting over je vermogen op 1 januari, niet over wat je verdient bij een verkoop (module 6).
+- **Verkoop niet in paniek.** Spreek in je beleggingsplan af wanneer je verkoopt (module 5), en houd je daaraan. Bij een brede ETF is "de koers daalt" geen reden om te verkopen.
+- **Dividend:** verkoop je vlak voor de datum waarop het dividend wordt uitgekeerd, dan krijg je het niet meer. Maar het maakt niet echt uit: op de dag dat het dividend eraf gaat, daalt de koers ongeveer met datzelfde bedrag.
 
 ## Je portefeuille lezen
 
@@ -128,6 +187,10 @@ Daarna doet Sam hetzelfde met € 30 voor de obligatie-ETF. Vanaf volgende maand
 - **Een notering in dollars kiezen** en ongemerkt valutakosten betalen.
 - **Een marketorder op een rustig moment**, waardoor je meer betaalt dan verwacht.
 - **Elke dag naar je portefeuille kijken.** Dat maakt je onrustig, en onrust leidt tot fouten (module 5).
+- **Een stoploss zetten op een brede ETF.** Een tijdelijke dip kan je dan net voor het herstel uit de markt gooien.
+- **Een order 'tot annulering' vergeten.** Hij kan weken later ineens worden uitgevoerd.
+- **Een Amerikaans aandeel 's ochtends kopen.** De Amerikaanse beurs is dan nog dicht en de spread is groot.
+- **Verkopen met een marketorder bij een klein aandeel.** Je krijgt dan mogelijk veel minder dan de laatste koers.
 
 ## Veelgestelde vragen
 
@@ -140,6 +203,15 @@ Je ziet ze meestal direct in je portefeuille. Officieel worden ze één werkdag 
 **Hoe verkoop ik later?**
 Op dezelfde manier: je kiest je belegging, kiest "verkopen", een ordertype en het aantal. Doe dat alleen als het in je plan past (module 5).
 
+**Hoe lang duurt het voordat ik mijn geld heb na een verkoop?**
+Op je beleggingsrekening staat het meestal direct. Naar je bankrekening duurt het meestal één tot een paar werkdagen, omdat de beurs de verkoop eerst afhandelt.
+
+**Moet ik belasting betalen als ik met winst verkoop?**
+Nee, niet apart. In Nederland betaal je in box 3 belasting over je vermogen, niet over de winst bij een verkoop. Meer in module 6.
+
+**Kan ik een aandeel kopen als de beurs dicht is?**
+Je kunt vaak wel een order opgeven. Die wordt uitgevoerd zodra de beurs opengaat. Gebruik dan een limietorder, want de openingsprijs kan afwijken.
+
 ## Begrippen uit deze les
 
 | Begrip | Betekenis |
@@ -150,10 +222,15 @@ Op dezelfde manier: je kiest je belegging, kiest "verkopen", een ordertype en he
 | Orderbevestiging | Overzicht van een uitgevoerde transactie |
 | Gemiddelde aankoopkoers (GAK) | Wat je gemiddeld per stuk hebt betaald |
 | Ongerealiseerde winst | Winst op papier, omdat je nog niet hebt verkocht |
+| Stoplossorder | Order die automatisch verkoopt zodra de koers onder een grens zakt |
+| Stop-limietorder | Order die een limietorder wordt zodra de koers een grens raakt |
+| Dagorder | Order die aan het eind van de handelsdag vervalt |
+| Openingsveiling | Begin van de handelsdag, waarin alle nachtorders tegen één prijs worden verwerkt |
+| Afwikkeling | Het afhandelen van een aankoop of verkoop door de beurs, waarna het geld of de stukken definitief zijn overgeboekt |
 
 ## Test jezelf
 
-Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
+Meerkeuzetest: 7 vragen. Kies telkens één antwoord.
 
 **1. Waarom zoek je een fonds op met de ISIN?**
 
@@ -179,6 +256,24 @@ Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
 - b) Transactiekosten en de spread
 - c) De beurs is gecrasht
 
+**5. Je zet een stoploss op € 42. Het aandeel opent na slecht nieuws op € 36. Voor ongeveer welke prijs verkoop je?**
+
+- a) € 42
+- b) € 36
+- c) Er wordt niet verkocht
+
+**6. Je wilt Apple kopen. Wanneer is de spread meestal het kleinst?**
+
+- a) Om 9:15
+- b) Na ongeveer 15:30 Nederlandse tijd
+- c) Om 23:00
+
+**7. Je verkoopt een ETF met winst. Wat betaal je in Nederland aan belasting over die winst?**
+
+- a) Niets apart: je betaalt box 3 over je vermogen
+- b) 25% over de winst
+- c) 15% dividendbelasting
+
 <details>
 <summary>Antwoorden</summary>
 
@@ -186,6 +281,9 @@ Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
 2. **c) Direct kopen tegen de beste prijs op dat moment.** Een marketorder voert direct uit. Een limietorder koopt alleen tegen jouw prijs of beter.
 3. **a) Kopen tegen jouw opgegeven prijs of beter.** Met een limietorder bepaal je de maximale prijs. Komt de koers daar niet, dan wordt er niet gekocht.
 4. **b) Transactiekosten en de spread.** Je betaalt kosten en koopt tegen de laatprijs. Daardoor sta je meteen een klein beetje in de min. Dat is normaal.
+5. **b) € 36.** Een stoploss wordt een marketorder zodra de grens is doorbroken. Je verkoopt dan tegen de prijs van dat moment: rond € 36.
+6. **b) Na ongeveer 15:30 Nederlandse tijd.** Apple wordt vooral in New York verhandeld. Die beurs opent om ongeveer 15:30 Nederlandse tijd. Dan is er de meeste handel.
+7. **a) Niets apart: je betaalt box 3 over je vermogen.** In Nederland betaal je box 3-belasting over je vermogen op 1 januari. Over de winst bij een verkoop betaal je niet apart belasting.
 
 </details>
 
@@ -194,6 +292,8 @@ Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
 1. Doe je eerste aankoop, met de stappen uit deze les.
 2. Maak een schermafbeelding van je orderbevestiging en bewaar die.
 3. Schrijf in je werkblad: datum, fonds, aantal of bedrag, koers en kosten.
+4. Zoek in de app van je broker een Nederlands, een Amerikaans en een Zwitsers aandeel op. Noteer per aandeel de beurs, de valuta en wat je broker aan wisselkosten rekent. Je hoeft niets te kopen.
+5. Open het verkoopscherm van een belegging die je hebt (of een demo), en kijk welke ordertypes en geldigheden je kunt kiezen. Annuleer daarna.
 
 ## Videoscript (ongeveer 6 minuten)
 

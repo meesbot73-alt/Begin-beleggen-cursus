@@ -6,8 +6,9 @@ Dit is de module waarin het echt gebeurt. Je kiest een broker, opent een rekenin
 | --- | --- | --- |
 | [4.1](les-4-1-broker-kiezen.md) | Een broker kiezen: waar let je op? | 15 min + video 6 min |
 | [4.2](les-4-2-rekening-openen.md) | Een rekening openen | 12 min + video 5 min |
-| [4.3](les-4-3-eerste-aankoop.md) | Je eerste aankoop stap voor stap | 14 min + video 6 min |
-| [4.4](les-4-4-eenmalig-of-periodiek.md) | Eenmalig inleggen of periodiek beleggen | 12 min + video 5 min |
+| [4.3](les-4-3-eerste-aankoop.md) | Je eerste aankoop stap voor stap | 28 min + video 6 min |
+| [Orderbriefje](orderbriefje.md) | Invullen vóór je op Kopen of Verkopen drukt | bij les 4.3 |
+| [4.4](les-4-4-eenmalig-of-periodiek.md) | Eenmalig inleggen of periodiek beleggen | 20 min + video 5 min |
 
 Extra:
 

@@ -1,6 +1,6 @@
 # Les 1.1: Sparen versus beleggen
 
-**Leestijd:** ongeveer 12 minuten · **Video:** ongeveer 5 minuten
+**Leestijd:** ongeveer 15 minuten · **Video:** ongeveer 5 minuten
 
 ## In het kort
 
@@ -53,6 +53,26 @@ Op twee manieren:
 - **De waarde schommelt.** In 2008 daalden wereldwijde aandelen bijna 40%, en in 2022 ging er ook een flink stuk af. Wie bleef zitten, zag de koersen in de jaren daarna weer herstellen, maar dat moet je wel kunnen uitzitten.
 - **Geen garantie.** Rendement uit het verleden zegt niets zeker over de toekomst.
 - **Tijd is nodig.** Beleggen werkt het best als je je geld minstens 5 jaar, liefst langer, kunt laten staan.
+
+### Waar komt het rendement vandaan? Drie echte bedrijven
+
+Beleggen in aandelen betekent: mede-eigenaar worden van bedrijven. Groeien die bedrijven en verdienen ze meer, dan wordt jouw stukje meer waard en krijg je vaak een groter dividend. Drie bekende bedrijven van de Amsterdamse beurs, van 2021 naar 2025:
+
+| Bedrijf | Wat doen ze? | Omzet 2021 → 2025 | Nettowinst 2021 → 2025 | Dividend per aandeel 2021 → 2025 |
+| --- | --- | --- | --- | --- |
+| ASML | Machines om chips te maken | € 18,6 → € 32,7 miljard | € 5,9 → € 9,6 miljard | € 5,50 → € 7,50 |
+| Shell | Olie, gas en energie | $ 261 → $ 267 miljard (piek $ 381 in 2022) | $ 20 → $ 18 miljard (piek $ 42 in 2022) | $ 0,89 → $ 1,45 |
+| Randstad | Uitzendbureau | € 24,6 → € 23,1 miljard | € 0,8 → € 0,3 miljard | € 2,19 → € 1,62 |
+
+Bron: jaarcijfers van de bedrijven. Shell rapporteert in dollars.
+
+Wat zie je?
+
+- **ASML groeide flink.** Meer omzet, meer winst en elk jaar een hoger dividend. Aandeelhouders verdienden mee.
+- **Shell schommelt mee met de olie- en gasprijs.** In 2022 verdiende Shell recordbedragen, daarna minder. Het dividend steeg wel elk jaar, na een flinke verlaging in 2020.
+- **Randstad had het lastig.** Als de economie afkoelt, huren bedrijven minder uitzendkrachten in. De winst en het dividend daalden.
+
+Dit is precies waarom beleggers spreiden. Je weet vooraf niet welk bedrijf het goed gaat doen. Met een breed fonds heb je ze allemaal, plus duizenden andere. De bedrijven die groeien, trekken de rest mee. Hoe je zelf een bedrijf leert beoordelen, leer je in les 3.1.
 
 ## Risico is niet hetzelfde als gokken
 

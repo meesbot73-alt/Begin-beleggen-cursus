@@ -1,6 +1,6 @@
 # Les 4.4: Eenmalig inleggen of periodiek beleggen
 
-**Leestijd:** ongeveer 12 minuten · **Video:** ongeveer 5 minuten
+**Leestijd:** ongeveer 20 minuten · **Video:** ongeveer 5 minuten
 
 ## In het kort
 
@@ -26,6 +26,36 @@ Maar in een derde van de gevallen was gespreid inleggen beter. En voor veel mens
 - Beleg je uit je salaris? Dan beleg je vanzelf periodiek. Mooi zo.
 - Heb je een bedrag ineens en slaap je er rustig onder als het daalt? In één keer kan.
 - Maakt een daling vlak na je aankoop je onrustig? Spreid het bedrag over 3 tot 6 maanden.
+
+### Rekenvoorbeeld: periodiek inleggen tijdens een daling
+
+Waarom voelt periodiek beleggen zo prettig bij een daling? Een simpel voorbeeld met een fictieve ETF. Je legt vijf maanden lang € 100 in. De koers zakt eerst flink en komt dan terug waar hij begon:
+
+| Maand | Koers | Inleg | Stukken gekocht |
+| --- | --- | --- | --- |
+| 1 | € 100 | € 100 | 1,00 |
+| 2 | € 80 | € 100 | 1,25 |
+| 3 | € 60 | € 100 | 1,67 |
+| 4 | € 80 | € 100 | 1,25 |
+| 5 | € 100 | € 100 | 1,00 |
+| **Totaal** | | **€ 500** | **6,17** |
+
+Aan het eind is de koers weer € 100, precies als bij de start. Toch zijn je 6,17 stukken nu **€ 617** waard: 23% meer dan je inlegde. Dat komt doordat je in de goedkope maanden automatisch meer stukken kocht. Zo werd de daling voor jou een kans in plaats van een ramp.
+
+In het echt gaat het zelden zo netjes. Maar het principe klopt: wie tijdens een daling blijft inleggen, koopt goedkoop in. Dat zag je ook bij de kredietcrisis en corona in les 3.4.
+
+### Periodiek beleggen per broker
+
+Niet elke broker doet het op dezelfde manier. Op hoofdlijnen (peildatum en details: [brokerbijlage](bijlage-brokervergelijking.md)):
+
+| Broker | Hoe heet het? | Wat kun je erin kopen? | Kosten per aankoop |
+| --- | --- | --- | --- |
+| DEGIRO | Geen automatisch plan | Je koopt zelf, hele stukken | € 1 bij de kernselectie |
+| MEXEM | Terugkerend beleggingsplan | Aandelen en ETF's, deels in fracties | Het gewone ordertarief |
+| Saxo | AutoInvest | ETF's en fondsen, geen losse aandelen | € 0 |
+| Trade Republic | Beleggingsplan (spaarplan) | Veel ETF's en ook aandelen, in fracties | € 0 |
+
+**Ook losse aandelen periodiek?** Bij sommige brokers kun je ook elke maand een vast bedrag in een los aandeel steken. Dat is handig voor je speelpot, maar let op: het maakt een slecht gekozen aandeel niet beter. Periodiek inleggen spreidt over de tijd, niet over bedrijven.
 
 ## Je beleggingsplan instellen
 
@@ -101,6 +131,7 @@ Bij Sam: zodra het rijbewijs betaald is, gaat de € 150 voor het rijbewijs naar
 - **Het plan op de dag van je salaris zetten.** Als je salaris een dag later komt, mislukt de inleg.
 - **Een groot bedrag ineens beleggen terwijl je buffer nog niet vol is.**
 - **Wachten met een bedrag ineens "tot de beurs gezakt is".** Dat moment kan heel lang uitblijven.
+- **Je beleggingsplan stopzetten tijdens een daling.** Juist dan koop je de meeste stukken voor je geld.
 
 ## Veelgestelde vragen
 
@@ -124,7 +155,7 @@ Het verschil is heel klein. Maandelijks past bij een maandsalaris en is overzich
 
 ## Test jezelf
 
-Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
+Meerkeuzetest: 5 vragen. Kies telkens één antwoord.
 
 **1. Waarom levert eenmalig inleggen gemiddeld iets meer op?**
 
@@ -150,6 +181,12 @@ Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
 - b) Het gaat automatisch en je hoeft nooit het juiste moment te kiezen
 - c) Je betaalt geen belasting
 
+**5. Je legt drie maanden € 100 in bij koersen van € 100, € 50 en € 100. Hoeveel stukken heb je?**
+
+- a) 3
+- b) 4
+- c) 2,5
+
 <details>
 <summary>Antwoorden</summary>
 
@@ -157,6 +194,7 @@ Meerkeuzetest: 4 vragen. Kies telkens één antwoord.
 2. **a) Omdat een daling vlak na aankoop veel spijt kan geven.** Spijt na een daling laat mensen stoppen. Een plan dat je volhoudt is beter dan een plan dat net iets meer oplevert.
 3. **c) Een paar dagen later, bijvoorbeeld de 27e.** Zo staat je salaris er zeker op voordat je plan geld afschrijft.
 4. **b) Het gaat automatisch en je hoeft nooit het juiste moment te kiezen.** Je legt elke maand automatisch in. Zo hoef je niet na te denken over het moment.
+5. **b) 4.** € 100 ÷ € 100 = 1, € 100 ÷ € 50 = 2, € 100 ÷ € 100 = 1. Samen 4 stukken, nu € 400 waard, terwijl je € 300 inlegde.
 
 </details>
 
